@@ -1,0 +1,983 @@
+2025-12-27 22:14:26,507 - uvicorn.error - INFO - Will watch for changes in these directories: ['/Users/hrithik/Desktop/projects/LLM Tester 2/app']
+2025-12-27 22:14:26,508 - uvicorn.error - INFO - Uvicorn running on http://127.0.0.1:8009 (Press CTRL+C to quit)
+2025-12-27 22:14:26,508 - uvicorn.error - INFO - Started reloader process [39261] using WatchFiles
+2025-12-27 22:14:27,751 - uvicorn.error - INFO - Started server process [39293]
+2025-12-27 22:14:27,752 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:14:27,752 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:14:27,752 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:14:27,752 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:14:27,752 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:14:27,752 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:14:27,752 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:15:05,682 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:15:05,692 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:15:05,790 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:15:05,912 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:15:05,913 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:15:05,913 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:15:05,913 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:15:05,914 - uvicorn.error - INFO - Finished server process [39293]
+2025-12-27 22:15:06,447 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:15:06,797 - uvicorn.error - INFO - Started server process [39905]
+2025-12-27 22:15:06,798 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:15:06,798 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:15:06,798 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:15:06,798 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:15:06,798 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:15:06,798 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:15:06,798 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:16:15,552 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:16:15,554 - uvicorn.error - WARNING - WatchFiles detected changes in 'main.py'. Reloading...
+2025-12-27 22:16:15,645 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:16:15,750 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:16:15,751 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:16:15,751 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:16:15,751 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:16:15,752 - uvicorn.error - INFO - Finished server process [39905]
+2025-12-27 22:16:16,233 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:16:16,594 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:16:16,955 - watchfiles.main - INFO - 7 changes detected
+2025-12-27 22:16:24,755 - watchfiles.main - INFO - 4 changes detected
+2025-12-27 22:16:25,119 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:16:53,243 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:16:53,244 - uvicorn.error - WARNING - WatchFiles detected changes in 'main.py'. Reloading...
+2025-12-27 22:16:53,879 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:17:03,365 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:17:03,366 - uvicorn.error - WARNING - WatchFiles detected changes in 'main.py'. Reloading...
+2025-12-27 22:17:03,953 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:17:47,390 - uvicorn.error - INFO - Stopping reloader process [39261]
+2025-12-27 22:19:46,086 - uvicorn.error - INFO - Will watch for changes in these directories: ['/Users/hrithik/Desktop/projects/LLM Tester 2/app']
+2025-12-27 22:19:46,086 - uvicorn.error - INFO - Uvicorn running on http://127.0.0.1:8009 (Press CTRL+C to quit)
+2025-12-27 22:19:46,087 - uvicorn.error - INFO - Started reloader process [44435] using WatchFiles
+2025-12-27 22:19:48,428 - uvicorn.error - INFO - Started server process [44504]
+2025-12-27 22:19:48,429 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:19:48,429 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:19:48,429 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:19:48,429 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:19:48,429 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:19:48,429 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:19:48,429 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:19:50,943 - app.middleware.error_handler - WARNING - Validation error on /app/v1/agents: [{'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}]
+2025-12-27 22:21:45,643 - app.middleware.error_handler - ERROR - ValueError on /app/v1/agents: [TypeError("'coroutine' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+2025-12-27 22:22:00,833 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:22:00,837 - uvicorn.error - WARNING - WatchFiles detected changes in 'routers/agents.py'. Reloading...
+2025-12-27 22:22:00,905 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:22:01,028 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:22:01,030 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:22:01,030 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:22:01,030 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:22:01,031 - uvicorn.error - INFO - Finished server process [44504]
+2025-12-27 22:22:01,971 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:22:02,493 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:22:04,550 - uvicorn.error - INFO - Started server process [46530]
+2025-12-27 22:22:04,550 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:22:04,551 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:22:04,551 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:22:04,551 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:22:04,551 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:22:04,551 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:22:04,551 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:22:07,702 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:22:07,703 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:22:07,802 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:22:07,904 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:22:07,904 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:22:07,904 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:22:07,904 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:22:07,905 - uvicorn.error - INFO - Finished server process [46530]
+2025-12-27 22:22:08,667 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:22:10,491 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:22:10,617 - uvicorn.error - INFO - Started server process [46658]
+2025-12-27 22:22:10,617 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:22:10,618 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:22:10,618 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:22:10,618 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:22:10,618 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:22:10,618 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:22:10,618 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:22:14,824 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:22:59,409 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:22:59,411 - uvicorn.error - WARNING - WatchFiles detected changes in 'models.py'. Reloading...
+2025-12-27 22:22:59,453 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:22:59,558 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:22:59,559 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:22:59,560 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:22:59,560 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:22:59,561 - uvicorn.error - INFO - Finished server process [46658]
+2025-12-27 22:23:00,375 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:00,740 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:23:01,428 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:01,428 - uvicorn.error - WARNING - WatchFiles detected changes in 'models.py'. Reloading...
+2025-12-27 22:23:03,045 - uvicorn.error - INFO - Started server process [47467]
+2025-12-27 22:23:03,045 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:23:03,045 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:23:03,045 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:23:03,045 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:23:03,046 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:23:03,046 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:23:03,046 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:23:03,049 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:23:03,799 - watchfiles.main - INFO - 2 changes detected
+2025-12-27 22:23:03,800 - uvicorn.error - WARNING - WatchFiles detected changes in 'models.py'. Reloading...
+2025-12-27 22:23:04,364 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:23:06,194 - uvicorn.error - INFO - Started server process [47522]
+2025-12-27 22:23:06,194 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:23:06,195 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:23:06,195 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:23:06,195 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:23:06,195 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:23:06,195 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:23:06,195 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:23:30,709 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:30,711 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:23:30,751 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:23:30,855 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:23:30,857 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:23:30,858 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:23:30,858 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:23:30,859 - uvicorn.error - INFO - Finished server process [47522]
+2025-12-27 22:23:31,716 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:32,240 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:23:34,241 - uvicorn.error - INFO - Started server process [47940]
+2025-12-27 22:23:34,241 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:23:34,242 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:23:34,242 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:23:34,242 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:23:34,242 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:23:34,242 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:23:34,242 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:23:36,522 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:36,523 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:23:36,564 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:23:36,666 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:23:36,669 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:23:36,669 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:23:36,669 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:23:36,670 - uvicorn.error - INFO - Finished server process [47940]
+2025-12-27 22:23:38,635 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:39,164 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:23:41,053 - uvicorn.error - INFO - Started server process [48071]
+2025-12-27 22:23:41,053 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:23:41,054 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:23:41,054 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:23:41,054 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:23:41,054 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:23:41,054 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:23:41,054 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:23:41,784 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:41,785 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:23:41,872 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:23:41,974 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:23:41,975 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:23:41,975 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:23:41,975 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:23:41,975 - uvicorn.error - INFO - Finished server process [48071]
+2025-12-27 22:23:42,802 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:43,218 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:23:43,581 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:43,582 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:23:44,948 - uvicorn.error - INFO - Started server process [48141]
+2025-12-27 22:23:44,949 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:23:44,949 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:23:44,949 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:23:44,949 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:23:44,949 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:23:44,949 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:23:44,949 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:23:44,952 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:23:45,680 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:23:46,042 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:23:47,579 - uvicorn.error - INFO - Started server process [48189]
+2025-12-27 22:23:47,579 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:23:47,579 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:23:47,579 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:23:47,580 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:23:47,580 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:23:47,580 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:23:47,580 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:23:47,858 - app.middleware.error_handler - ERROR - ValueError on /app/v1/agents: [TypeError("'coroutine' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+2025-12-27 22:23:49,283 - app.middleware.error_handler - ERROR - ValueError on /app/v1/agents: [TypeError("'coroutine' object is not iterable"), TypeError('vars() argument must have __dict__ attribute')]
+2025-12-27 22:24:08,176 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:08,177 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:24:08,192 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:24:08,294 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:24:08,295 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:24:08,295 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:24:08,296 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:24:08,296 - uvicorn.error - INFO - Finished server process [48189]
+2025-12-27 22:24:09,126 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:09,656 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:24:11,540 - uvicorn.error - INFO - Started server process [48553]
+2025-12-27 22:24:11,540 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:24:11,541 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:24:11,541 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:24:11,541 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:24:11,541 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:24:11,541 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:24:11,541 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:24:19,923 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:19,924 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:24:19,931 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:24:20,034 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:24:20,036 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:24:20,036 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:24:20,037 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:24:20,037 - uvicorn.error - INFO - Finished server process [48553]
+2025-12-27 22:24:20,836 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:21,309 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:24:22,102 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:22,103 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:24:23,377 - uvicorn.error - INFO - Started server process [48746]
+2025-12-27 22:24:23,377 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:24:23,377 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:24:23,378 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:24:23,378 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:24:23,378 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:24:23,378 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:24:23,378 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:24:23,381 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:24:24,103 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:24,468 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:24:26,013 - uvicorn.error - INFO - Started server process [48797]
+2025-12-27 22:24:26,014 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:24:26,014 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:24:26,014 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:24:26,014 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:24:26,014 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:24:26,014 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:24:26,014 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:24:32,117 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:32,118 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 22:24:32,130 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:24:32,232 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:24:32,234 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:24:32,234 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:24:32,235 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:24:32,235 - uvicorn.error - INFO - Finished server process [48797]
+2025-12-27 22:24:33,046 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:24:33,466 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:24:35,086 - uvicorn.error - INFO - Started server process [48945]
+2025-12-27 22:24:35,087 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:24:35,087 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:24:35,087 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:24:35,087 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:24:35,087 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:24:35,087 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:24:35,087 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:24:36,690 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:24:38,760 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:25:51,745 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:25:51,751 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:25:51,847 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:25:51,949 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:25:51,950 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:25:51,950 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:25:51,951 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:25:51,951 - uvicorn.error - INFO - Finished server process [48945]
+2025-12-27 22:25:52,747 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:25:55,180 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:25:55,336 - uvicorn.error - INFO - Started server process [50165]
+2025-12-27 22:25:55,336 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:25:55,337 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:25:55,337 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:25:55,337 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:25:55,337 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:25:55,337 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:25:55,337 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:26:04,908 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:04,910 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:26:04,933 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:26:05,036 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:26:05,037 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:26:05,038 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:26:05,038 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:26:05,039 - uvicorn.error - INFO - Finished server process [50165]
+2025-12-27 22:26:05,815 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:08,071 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:26:08,226 - uvicorn.error - INFO - Started server process [50363]
+2025-12-27 22:26:08,226 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:26:08,226 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:26:08,226 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:26:08,226 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:26:08,226 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:26:08,226 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:26:08,227 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:26:17,714 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:17,714 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:26:17,722 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:26:17,824 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:26:17,824 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:26:17,824 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:26:17,824 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:26:17,825 - uvicorn.error - INFO - Finished server process [50363]
+2025-12-27 22:26:18,606 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:20,833 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:26:20,955 - uvicorn.error - INFO - Started server process [50561]
+2025-12-27 22:26:20,955 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:26:20,955 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:26:20,955 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:26:20,955 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:26:20,955 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:26:20,955 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:26:20,956 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:26:33,542 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:33,543 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:26:33,605 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:26:33,707 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:26:33,708 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:26:33,708 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:26:33,708 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:26:33,708 - uvicorn.error - INFO - Finished server process [50561]
+2025-12-27 22:26:34,480 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:36,302 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:26:36,429 - uvicorn.error - INFO - Started server process [50816]
+2025-12-27 22:26:36,430 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:26:36,430 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:26:36,430 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:26:36,430 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:26:36,430 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:26:36,430 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:26:36,430 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:26:46,898 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:46,899 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:26:46,933 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:26:47,035 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:26:47,036 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:26:47,036 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:26:47,036 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:26:47,037 - uvicorn.error - INFO - Finished server process [50816]
+2025-12-27 22:26:47,813 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:50,026 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:26:50,162 - uvicorn.error - INFO - Started server process [51040]
+2025-12-27 22:26:50,163 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:26:50,163 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:26:50,163 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:26:50,163 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:26:50,163 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:26:50,163 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:26:50,163 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:26:56,142 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:56,142 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:26:56,227 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:26:56,329 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:26:56,330 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:26:56,330 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:26:56,330 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:26:56,330 - uvicorn.error - INFO - Finished server process [51040]
+2025-12-27 22:26:57,105 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:26:58,928 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:26:59,060 - uvicorn.error - INFO - Started server process [51174]
+2025-12-27 22:26:59,060 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:26:59,060 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:26:59,060 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:26:59,060 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:26:59,061 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:26:59,061 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:26:59,061 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:27:06,612 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:27:06,613 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:27:06,642 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:27:06,746 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:27:06,748 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:27:06,748 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:27:06,748 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:27:06,749 - uvicorn.error - INFO - Finished server process [51174]
+2025-12-27 22:27:07,542 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:27:09,651 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:27:09,837 - uvicorn.error - INFO - Started server process [51362]
+2025-12-27 22:27:09,838 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:27:09,839 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:27:09,839 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:27:09,839 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:27:09,839 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:27:09,839 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:27:09,839 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:27:22,481 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:27:22,482 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:27:22,577 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:27:22,680 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:27:22,681 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:27:22,681 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:27:22,682 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:27:22,682 - uvicorn.error - INFO - Finished server process [51362]
+2025-12-27 22:27:23,426 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:27:25,689 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:27:25,820 - uvicorn.error - INFO - Started server process [51600]
+2025-12-27 22:27:25,820 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:27:25,821 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:27:25,821 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:27:25,821 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:27:25,821 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:27:25,821 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:27:25,821 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:27:28,997 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:27:30,899 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:28:11,331 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:11,333 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:28:11,419 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:28:11,522 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:28:11,523 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:28:11,523 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:28:11,523 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:28:11,524 - uvicorn.error - INFO - Finished server process [51600]
+2025-12-27 22:28:12,348 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:14,863 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:28:15,046 - uvicorn.error - INFO - Started server process [52347]
+2025-12-27 22:28:15,046 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:28:15,047 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:28:15,047 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:28:15,047 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:28:15,047 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:28:15,047 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:28:15,047 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:28:17,272 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:17,273 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:28:17,275 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:28:17,376 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:28:17,377 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:28:17,378 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:28:17,378 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:28:17,379 - uvicorn.error - INFO - Finished server process [52347]
+2025-12-27 22:28:18,224 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:20,095 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:28:20,261 - uvicorn.error - INFO - Started server process [52455]
+2025-12-27 22:28:20,261 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:28:20,261 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:28:20,261 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:28:20,261 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:28:20,261 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:28:20,261 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:28:20,261 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:28:20,458 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:20,458 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:28:20,464 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:28:20,566 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:28:20,567 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:28:20,567 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:28:20,567 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:28:20,568 - uvicorn.error - INFO - Finished server process [52455]
+2025-12-27 22:28:21,370 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:23,300 - watchfiles.main - INFO - 4 changes detected
+2025-12-27 22:28:23,301 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:28:23,364 - uvicorn.error - INFO - Started server process [52522]
+2025-12-27 22:28:23,365 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:28:23,365 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:28:23,365 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:28:23,365 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:28:23,365 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:28:23,365 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:28:23,365 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:28:23,369 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:28:24,105 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:25,378 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:28:25,378 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:28:26,045 - uvicorn.error - INFO - Started server process [52561]
+2025-12-27 22:28:26,046 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:28:26,046 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:28:26,046 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:28:26,046 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:28:26,046 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:28:26,046 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:28:26,046 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:28:26,048 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:28:26,746 - watchfiles.main - INFO - 4 changes detected
+2025-12-27 22:28:28,646 - uvicorn.error - INFO - Started server process [52614]
+2025-12-27 22:28:28,647 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:28:28,647 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:28:28,647 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:28:28,647 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:28:28,647 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:28:28,647 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:28:28,647 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:28:33,779 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:28:36,063 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:29:05,508 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:29:05,511 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:29:05,543 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:29:05,645 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:29:05,646 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:29:05,646 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:29:05,646 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:29:05,646 - uvicorn.error - INFO - Finished server process [52614]
+2025-12-27 22:29:06,468 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:29:07,813 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:29:07,814 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:29:09,045 - uvicorn.error - INFO - Started server process [53229]
+2025-12-27 22:29:09,046 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:29:09,046 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:29:09,046 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:29:09,046 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:29:09,046 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:29:09,046 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:29:09,046 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:29:09,049 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:29:09,750 - watchfiles.main - INFO - 4 changes detected
+2025-12-27 22:29:11,590 - uvicorn.error - INFO - Started server process [53286]
+2025-12-27 22:29:11,590 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:29:11,591 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:29:11,591 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:29:11,591 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:29:11,591 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:29:11,591 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:29:11,591 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:29:14,682 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:29:16,631 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:30:44,519 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:30:44,521 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:30:44,581 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:30:44,685 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:30:44,687 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:30:44,687 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:30:44,687 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:30:44,688 - uvicorn.error - INFO - Finished server process [53286]
+2025-12-27 22:30:45,574 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:30:48,199 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:30:48,397 - uvicorn.error - INFO - Started server process [54728]
+2025-12-27 22:30:48,397 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:30:48,397 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:30:48,397 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:30:48,398 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:30:48,398 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:30:48,398 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:30:48,398 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:30:50,638 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:30:53,173 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 22:31:55,251 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:31:55,254 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:31:55,333 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:31:55,439 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:31:55,442 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:31:55,443 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:31:55,443 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:31:55,444 - uvicorn.error - INFO - Finished server process [54728]
+2025-12-27 22:31:56,294 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:31:58,814 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:31:58,966 - uvicorn.error - INFO - Started server process [55815]
+2025-12-27 22:31:58,966 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:31:58,967 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:31:58,967 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:31:58,967 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:31:58,967 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:31:58,968 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:31:58,968 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:32:06,372 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:32:06,374 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:32:06,443 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:32:06,545 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:32:06,546 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:32:06,546 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:32:06,546 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:32:06,547 - uvicorn.error - INFO - Finished server process [55815]
+2025-12-27 22:32:07,291 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:32:09,165 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:32:09,165 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:32:09,639 - uvicorn.error - INFO - Started server process [56004]
+2025-12-27 22:32:09,639 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:32:09,640 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:32:09,640 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:32:09,640 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:32:09,640 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:32:09,640 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:32:09,640 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:32:09,643 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 70, in serve
+    with self.capture_signals():
+         ~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/server.py", line 331, in capture_signals
+    signal.raise_signal(captured_signal)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/rich_toolkit/utils/colors.py", line 159, in <lambda>
+    signal.SIGTERM, lambda signum, frame: (restore_terminal(), sys.exit(0))
+                                                               ~~~~~~~~^^^
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/starlette/routing.py", line 701, in lifespan
+    await receive()
+  File "/Users/hrithik/Desktop/projects/LLM Tester 2/.venv/lib/python3.13/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-12-27 22:32:10,358 - watchfiles.main - INFO - 4 changes detected
+2025-12-27 22:32:12,297 - uvicorn.error - INFO - Started server process [56055]
+2025-12-27 22:32:12,298 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:32:12,298 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:32:12,298 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:32:12,298 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:32:12,298 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:32:12,298 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:32:12,298 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 22:32:24,048 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:32:24,049 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 22:32:24,130 - uvicorn.error - INFO - Shutting down
+2025-12-27 22:32:24,232 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 22:32:24,234 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 22:32:24,234 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 22:32:24,234 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 22:32:24,235 - uvicorn.error - INFO - Finished server process [56055]
+2025-12-27 22:32:25,020 - watchfiles.main - INFO - 1 change detected
+2025-12-27 22:32:27,116 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 22:32:27,268 - uvicorn.error - INFO - Started server process [56303]
+2025-12-27 22:32:27,269 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 22:32:27,269 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 22:32:27,269 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 22:32:27,269 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 22:32:27,270 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 22:32:27,270 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 22:32:27,270 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 23:21:31,828 - watchfiles.main - INFO - 1 change detected
+2025-12-27 23:21:31,832 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/tools/tool.py'. Reloading...
+2025-12-27 23:21:31,930 - uvicorn.error - INFO - Shutting down
+2025-12-27 23:21:32,037 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 23:21:32,038 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 23:21:32,038 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 23:21:32,039 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 23:21:32,039 - uvicorn.error - INFO - Finished server process [56303]
+2025-12-27 23:21:33,007 - watchfiles.main - INFO - 1 change detected
+2025-12-27 23:21:35,826 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 23:21:35,956 - uvicorn.error - INFO - Started server process [1176]
+2025-12-27 23:21:35,956 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 23:21:35,957 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 23:21:35,957 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 23:21:35,957 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 23:21:35,957 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 23:21:35,957 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 23:21:35,957 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 23:21:48,300 - uvicorn.error - INFO - Shutting down
+2025-12-27 23:21:48,403 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 23:21:48,404 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 23:21:48,404 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 23:21:48,404 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 23:21:48,404 - uvicorn.error - INFO - Finished server process [1176]
+2025-12-27 23:21:48,470 - uvicorn.error - INFO - Stopping reloader process [44435]
+2025-12-27 23:26:51,262 - uvicorn.error - INFO - Will watch for changes in these directories: ['/Users/hrithik/Desktop/projects/LLM Tester 2/app']
+2025-12-27 23:26:51,263 - uvicorn.error - INFO - Uvicorn running on http://127.0.0.1:8009 (Press CTRL+C to quit)
+2025-12-27 23:26:51,263 - uvicorn.error - INFO - Started reloader process [7028] using WatchFiles
+2025-12-27 23:26:53,510 - uvicorn.error - INFO - Started server process [7068]
+2025-12-27 23:26:53,511 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 23:26:53,512 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 23:26:53,512 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 23:26:53,512 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 23:26:53,512 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 23:26:53,512 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 23:26:53,512 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 23:27:12,722 - uvicorn.error - INFO - Shutting down
+2025-12-27 23:27:12,828 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 23:27:12,830 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 23:27:12,830 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 23:27:12,830 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 23:27:12,831 - uvicorn.error - INFO - Finished server process [7068]
+2025-12-27 23:27:12,871 - uvicorn.error - INFO - Stopping reloader process [7028]
+2025-12-27 23:27:16,345 - uvicorn.error - INFO - Will watch for changes in these directories: ['/Users/hrithik/Desktop/projects/LLM Tester 2/app']
+2025-12-27 23:27:16,346 - uvicorn.error - INFO - Uvicorn running on http://127.0.0.1:8009 (Press CTRL+C to quit)
+2025-12-27 23:27:16,346 - uvicorn.error - INFO - Started reloader process [7583] using WatchFiles
+2025-12-27 23:27:18,555 - uvicorn.error - INFO - Started server process [7646]
+2025-12-27 23:27:18,556 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 23:27:18,556 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 23:27:18,556 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 23:27:18,556 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 23:27:18,556 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 23:27:18,556 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 23:27:18,556 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 23:27:24,630 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 23:27:33,774 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 23:28:48,300 - watchfiles.main - INFO - 1 change detected
+2025-12-27 23:28:48,305 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 23:28:48,370 - uvicorn.error - INFO - Shutting down
+2025-12-27 23:28:48,481 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 23:28:48,483 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 23:28:48,484 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 23:28:48,484 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 23:28:48,485 - uvicorn.error - INFO - Finished server process [7646]
+2025-12-27 23:28:49,453 - watchfiles.main - INFO - 1 change detected
+2025-12-27 23:28:49,976 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 23:28:51,982 - uvicorn.error - INFO - Started server process [9052]
+2025-12-27 23:28:51,983 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 23:28:51,983 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 23:28:51,983 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 23:28:51,983 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 23:28:51,983 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 23:28:51,983 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 23:28:51,983 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 23:28:53,752 - watchfiles.main - INFO - 1 change detected
+2025-12-27 23:28:53,753 - uvicorn.error - WARNING - WatchFiles detected changes in 'agents/main.py'. Reloading...
+2025-12-27 23:28:53,803 - uvicorn.error - INFO - Shutting down
+2025-12-27 23:28:53,905 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 23:28:53,906 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 23:28:53,907 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 23:28:53,907 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 23:28:53,908 - uvicorn.error - INFO - Finished server process [9052]
+2025-12-27 23:28:54,677 - watchfiles.main - INFO - 1 change detected
+2025-12-27 23:28:55,042 - watchfiles.main - INFO - 3 changes detected
+2025-12-27 23:28:56,568 - uvicorn.error - INFO - Started server process [9149]
+2025-12-27 23:28:56,569 - uvicorn.error - INFO - Waiting for application startup.
+2025-12-27 23:28:56,569 - app.main - INFO - 🚀 Starting LLM Backend API...
+2025-12-27 23:28:56,569 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-27 23:28:56,569 - app.main - WARNING - ⚠️ No existing index found: Index files not found
+2025-12-27 23:28:56,569 - app.services.llm_service - WARNING - Ollama health check failed: No module named 'ollama'
+2025-12-27 23:28:56,569 - app.main - INFO - ✅ Ollama service is available
+2025-12-27 23:28:56,569 - uvicorn.error - INFO - Application startup complete.
+2025-12-27 23:29:02,118 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 23:29:10,369 - httpx - INFO - HTTP Request: POST https://abhishek-jakhmola-team-oab-sophius-abg-01.openai.azure.com/openai/deployments/gpt-4.1/chat/completions?api-version=2024-10-01-preview "HTTP/1.1 200 OK"
+2025-12-27 23:29:31,372 - uvicorn.error - INFO - Shutting down
+2025-12-27 23:29:31,474 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-12-27 23:29:31,476 - app.main - INFO - 🛑 Shutting down LLM Backend API...
+2025-12-27 23:29:31,476 - app.main - INFO - ✅ Index saved successfully
+2025-12-27 23:29:31,476 - uvicorn.error - INFO - Application shutdown complete.
+2025-12-27 23:29:31,477 - uvicorn.error - INFO - Finished server process [9149]
+2025-12-27 23:29:31,559 - uvicorn.error - INFO - Stopping reloader process [7583]

@@ -1,0 +1,623 @@
+2025-12-19 12:19:39,753 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 12:43:35,826 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 12:47:49,706 - app.services.document_service - INFO - File saved: storage/documents\6d2256a9-2792-476c-a906-5798d6f2bc5d_Inward Clearing User Manual.docx (26672 bytes)
+2025-12-19 12:47:49,833 - app.parsers.docx_parser - INFO - Extracted 98 chunks from DOCX: storage/documents\6d2256a9-2792-476c-a906-5798d6f2bc5d_Inward Clearing User Manual.docx
+2025-12-19 12:47:49,833 - app.services.indexer_service - INFO - Adding 98 chunks to index...
+2025-12-19 12:47:49,833 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 12:47:49,833 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 12:47:55,372 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 12:53:09,363 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 12:57:14,782 - app.services.document_service - INFO - File saved: storage/documents\cf10d8c8-d5ab-4428-821e-514d0784aaff_Interface_23456.xlsx (9587 bytes)
+2025-12-19 12:57:15,976 - app.parsers.excel_parser - INFO - Extracted 4 rows from Excel: storage/documents\cf10d8c8-d5ab-4428-821e-514d0784aaff_Interface_23456.xlsx
+2025-12-19 12:57:15,977 - app.services.indexer_service - INFO - Adding 4 chunks to index...
+2025-12-19 12:58:17,306 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 13:00:40,348 - app.middleware.error_handler - WARNING - Validation error on /api/v1/qna: [{'type': 'less_than_equal', 'loc': ('body', 'context_limit'), 'msg': 'Input should be less than or equal to 20', 'input': 50, 'ctx': {'le': 20}, 'url': 'https://errors.pydantic.dev/2.5/v/less_than_equal'}]
+2025-12-19 13:00:42,445 - app.middleware.error_handler - WARNING - Validation error on /api/v1/qna: [{'type': 'less_than_equal', 'loc': ('body', 'context_limit'), 'msg': 'Input should be less than or equal to 20', 'input': 50, 'ctx': {'le': 20}, 'url': 'https://errors.pydantic.dev/2.5/v/less_than_equal'}]
+2025-12-19 13:00:47,812 - app.middleware.error_handler - WARNING - Validation error on /api/v1/qna: [{'type': 'less_than_equal', 'loc': ('body', 'context_limit'), 'msg': 'Input should be less than or equal to 20', 'input': 50, 'ctx': {'le': 20}, 'url': 'https://errors.pydantic.dev/2.5/v/less_than_equal'}]
+2025-12-19 13:03:00,195 - app.services.llm_service - ERROR - LLM generation timed out after 120s
+2025-12-19 13:03:33,217 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 13:05:14,180 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 16:02:26,928 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 16:08:49,901 - app.services.document_service - INFO - File saved: storage/documents\daebe658-3223-43ad-8cc6-9c92f13aa7c6_NDVP_23456.xlsx (14786 bytes)
+2025-12-19 16:08:51,505 - app.parsers.excel_parser - INFO - Extracted 61 rows from Excel: storage/documents\daebe658-3223-43ad-8cc6-9c92f13aa7c6_NDVP_23456.xlsx
+2025-12-19 16:08:51,505 - app.services.indexer_service - INFO - Adding 61 chunks to index...
+2025-12-19 16:08:51,505 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 16:08:51,505 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 16:08:58,642 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 16:10:04,262 - app.services.document_service - INFO - File saved: storage/documents\e97fb2e8-3e0e-451c-b065-14e34d9a6cee_NDVP_23456.xlsx (14786 bytes)
+2025-12-19 16:10:04,707 - app.parsers.excel_parser - INFO - Extracted 61 rows from Excel: storage/documents\e97fb2e8-3e0e-451c-b065-14e34d9a6cee_NDVP_23456.xlsx
+2025-12-19 16:10:04,707 - app.services.indexer_service - INFO - Adding 61 chunks to index...
+2025-12-19 16:11:11,253 - app.services.document_service - INFO - File saved: storage/documents\7d68e8e8-7507-4391-b972-5d27c9425b49_Architecture.docx (19427 bytes)
+2025-12-19 16:11:11,449 - app.parsers.docx_parser - INFO - Extracted 72 chunks from DOCX: storage/documents\7d68e8e8-7507-4391-b972-5d27c9425b49_Architecture.docx
+2025-12-19 16:11:11,451 - app.services.indexer_service - INFO - Adding 72 chunks to index...
+2025-12-19 16:13:41,146 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 16:13:41,150 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 16:16:59,230 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 16:16:59,233 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 16:17:09,602 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 16:17:09,602 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 16:18:42,456 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 16:18:42,456 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 16:26:22,890 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 16:26:22,893 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 16:26:43,089 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 16:26:43,101 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 16:26:43,101 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 16:26:49,415 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 16:26:52,050 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 16:26:52,050 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 16:38:29,855 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 16:59:01,848 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:00:22,661 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:00:22,662 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:00:29,010 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 17:01:45,527 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:02:48,821 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:10:21,599 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:18:24,363 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:23:05,069 - app.middleware.error_handler - WARNING - Validation error on /api/v1/qna: [{'type': 'missing', 'loc': ('body', 'question'), 'msg': 'Field required', 'input': {'query': 'Explain inward clearing transcation', 'context_limit': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-19 17:23:09,249 - app.middleware.error_handler - WARNING - Validation error on /api/v1/qna: [{'type': 'missing', 'loc': ('body', 'question'), 'msg': 'Field required', 'input': {'query': 'Explain inward clearing transcation', 'context_limit': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-19 17:26:30,407 - app.middleware.error_handler - WARNING - Validation error on /api/v1/qna: [{'type': 'missing', 'loc': ('body', 'question'), 'msg': 'Field required', 'input': {'query': 'Explain inward clearing transcation?', 'context_limit': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-19 17:30:45,452 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:33:13,453 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:33:18,404 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:35:13,720 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:35:28,090 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:35:28,090 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/health: name 'DEFAULT_MODEL' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 79, in __call__
+    raise exc
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\main.py", line 110, in health_check
+    "LLM Model" : DEFAULT_MODEL,
+NameError: name 'DEFAULT_MODEL' is not defined
+2025-12-19 17:35:39,258 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:35:39,261 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/health: name 'DEFAULT_MODEL' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 79, in __call__
+    raise exc
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\main.py", line 110, in health_check
+    "LLM Model" : DEFAULT_MODEL,
+NameError: name 'DEFAULT_MODEL' is not defined
+2025-12-19 17:36:18,940 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:36:18,941 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/health: name 'DEFAULT_MODEL' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 79, in __call__
+    raise exc
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\main.py", line 110, in health_check
+    "LLM Model" : DEFAULT_MODEL,
+NameError: name 'DEFAULT_MODEL' is not defined
+2025-12-19 17:36:58,971 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:36:58,973 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/health: name 'DEFAULT_MODEL' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 79, in __call__
+    raise exc
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\main.py", line 110, in health_check
+    "LLM Model" : DEFAULT_MODEL,
+NameError: name 'DEFAULT_MODEL' is not defined
+2025-12-19 17:38:22,194 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:38:22,213 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:40:19,935 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:40:19,935 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:40:25,134 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 17:41:39,889 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:41:56,541 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:48:26,524 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-19 17:48:26,785 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:51:07,239 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-19 17:51:07,452 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:52:56,164 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-19 17:52:56,394 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:52:57,769 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:52:58,838 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:53:58,459 - app.main - INFO - Using LLM model: mistral:7b-instruct-v0.2-q4_K_M
+2025-12-19 17:53:58,674 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:54:06,175 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:54:16,972 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:54:16,972 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:54:21,342 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 17:54:22,711 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 17:54:22,711 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 17:56:29,131 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 17:56:42,745 - app.main - INFO - Using LLM model: mistral:7b-instruct-v0.2-q4_K_M
+2025-12-19 17:56:42,924 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:56:50,885 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:56:50,885 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:56:54,842 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 17:56:55,735 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-19 17:56:55,735 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-19 17:57:04,357 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:57:30,610 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-19 17:57:30,828 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:57:30,844 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:57:56,647 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:58:07,876 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:58:07,877 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-19 17:58:12,225 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-19 17:59:27,741 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-19 17:59:41,942 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-19 17:59:46,929 - app.services.llm_service - WARNING - Ollama health check failed: 
+2025-12-20 10:50:05,657 - app.main - INFO - Using LLM model:   
+2025-12-20 10:50:05,907 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:09:50,344 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:11:22,024 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:11:48,978 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 11:11:49,232 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:19:11,378 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:19:11,380 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:19:13,344 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 11:19:15,387 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-20 11:19:15,389 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-20 11:21:39,211 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 11:21:39,452 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:21:54,512 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:21:54,513 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:21:56,192 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 11:21:59,519 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-20 11:21:59,520 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-20 11:23:39,104 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:23:51,936 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-20 11:23:51,936 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-20 11:35:35,677 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 11:35:36,122 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:35:52,687 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:35:52,687 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:35:58,268 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 11:44:32,041 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 11:50:31,768 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 11:55:40,881 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 11:55:53,811 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 11:55:54,101 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 11:58:40,349 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:58:40,349 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 11:58:45,110 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 12:03:56,196 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:09:25,309 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:17:23,821 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:17:36,010 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 12:17:36,269 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 12:19:01,892 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 12:19:01,893 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 12:19:03,542 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 12:28:13,111 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:28:23,404 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 12:28:23,649 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 12:31:34,575 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 12:31:34,587 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 12:31:36,157 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 12:34:58,069 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:42:53,694 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:44:39,353 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:51:56,210 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 12:52:05,992 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 12:52:06,231 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 12:58:26,779 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 12:58:26,782 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 12:58:31,465 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 13:01:23,022 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 13:01:23,205 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 13:01:32,960 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 13:01:32,960 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 13:01:34,556 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 13:05:03,313 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 13:21:06,588 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 13:21:06,818 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 13:21:14,541 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 13:21:14,542 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 13:21:19,686 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 13:22:04,794 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 13:25:23,836 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-20 13:25:24,063 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-20 13:26:08,128 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-20 13:26:08,128 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-20 13:26:12,748 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-20 13:26:27,279 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 13:27:35,363 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:09:36,665 - app.middleware.error_handler - WARNING - Validation error on /api/v1/impact-analysis: [{'type': 'json_invalid', 'loc': ('body', 84), 'msg': 'JSON decode error', 'input': {}, 'ctx': {'error': 'Invalid control character at'}}]
+2025-12-20 15:13:16,511 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:18:26,278 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:18:26,279 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-20 15:18:53,982 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:24:32,528 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:25:31,436 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:32:34,184 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:33:45,411 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-20 15:33:45,411 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-20 15:34:24,770 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 12:06:35,693 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 12:06:36,156 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 12:10:54,958 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 12:10:54,960 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 12:11:01,576 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 12:11:04,445 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-22 12:11:04,447 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-22 12:12:11,355 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 12:12:11,806 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 12:12:16,495 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 12:12:16,497 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 12:12:33,823 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 12:12:36,545 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-22 12:12:36,545 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-22 12:27:30,193 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 12:53:35,632 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 12:55:16,582 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 12:55:16,603 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-22 12:55:47,467 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 15:31:10,672 - app.middleware.error_handler - WARNING - Validation error on /api/v1/impact-analysis: [{'type': 'model_attributes_type', 'loc': ('body',), 'msg': 'Input should be a valid dictionary or object to extract fields from', 'input': b'------WebKitFormBoundarye0J0eK6v3AOZ5C0j\r\nContent-Disposition: form-data; name="query"\r\n\r\nwhat all functionality will be impacted from screen 2345\r\n------WebKitFormBoundarye0J0eK6v3AOZ5C0j--\r\n', 'url': 'https://errors.pydantic.dev/2.5/v/model_attributes_type'}]
+2025-12-22 15:31:10,672 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/impact-analysis: Object of type bytes is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 272, in app
+    raise RequestValidationError(_normalize_errors(errors), body=body)
+fastapi.exceptions.RequestValidationError: [{'type': 'model_attributes_type', 'loc': ('body',), 'msg': 'Input should be a valid dictionary or object to extract fields from', 'input': b'------WebKitFormBoundarye0J0eK6v3AOZ5C0j\r\nContent-Disposition: form-data; name="query"\r\n\r\nwhat all functionality will be impacted from screen 2345\r\n------WebKitFormBoundarye0J0eK6v3AOZ5C0j--\r\n', 'url': 'https://errors.pydantic.dev/2.5/v/model_attributes_type'}]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 146, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\middleware\error_handler.py", line 31, in validation_exception_handler
+    return JSONResponse(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\responses.py", line 55, in __init__
+    self.body = self.render(content)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\responses.py", line 199, in render
+    return json.dumps(
+  File "C:\Users\Atik Dighe\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "C:\Users\Atik Dighe\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\Atik Dighe\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\Atik Dighe\AppData\Local\Programs\Python\Python310\lib\json\encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bytes is not JSON serializable
+2025-12-22 16:03:51,156 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-22 16:03:51,166 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-22 16:04:43,019 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-22 16:04:43,022 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-22 16:06:02,702 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 16:07:21,584 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 16:07:21,589 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-22 16:07:52,620 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:28:12,928 - app.middleware.error_handler - WARNING - Validation error on /api/v1/impact-analysis: [{'type': 'string_too_short', 'loc': ('body', 'query'), 'msg': 'String should have at least 10 characters', 'input': 'hgjjj', 'ctx': {'min_length': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/string_too_short'}]
+2025-12-22 17:28:41,123 - app.middleware.error_handler - WARNING - Validation error on /api/v1/impact-analysis: [{'type': 'string_too_short', 'loc': ('body', 'query'), 'msg': 'String should have at least 10 characters', 'input': '12345', 'ctx': {'min_length': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/string_too_short'}]
+2025-12-22 17:28:43,474 - app.middleware.error_handler - WARNING - Validation error on /api/v1/impact-analysis: [{'type': 'string_too_short', 'loc': ('body', 'query'), 'msg': 'String should have at least 10 characters', 'input': '12345', 'ctx': {'min_length': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/string_too_short'}]
+2025-12-22 17:28:44,362 - app.middleware.error_handler - WARNING - Validation error on /api/v1/impact-analysis: [{'type': 'string_too_short', 'loc': ('body', 'query'), 'msg': 'String should have at least 10 characters', 'input': '12345', 'ctx': {'min_length': 10}, 'url': 'https://errors.pydantic.dev/2.5/v/string_too_short'}]
+2025-12-22 17:37:58,143 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:40:03,776 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:45:49,620 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:48:54,720 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:51:02,877 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:54:57,980 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:54:57,990 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-22 17:55:50,279 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 17:59:34,937 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:01:45,282 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:11:58,587 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-22 18:11:58,587 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-22 18:13:07,591 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:14:32,716 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:15:10,634 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:16:48,215 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:16:48,215 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-22 18:17:16,570 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:22:14,065 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:23:56,517 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 18:23:56,517 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-22 18:24:24,403 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 19:48:34,969 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 19:48:35,330 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 19:49:12,169 - app.services.document_service - INFO - File saved: storage/documents\ab2d0c95-905c-4d37-b9a5-615e150c261c_NDVP_51071.xlsx (15273 bytes)
+2025-12-22 19:49:12,731 - app.parsers.excel_parser - INFO - Extracted 62 rows from Excel: storage/documents\ab2d0c95-905c-4d37-b9a5-615e150c261c_NDVP_51071.xlsx
+2025-12-22 19:49:12,731 - app.services.indexer_service - INFO - Adding 62 chunks to index...
+2025-12-22 19:49:12,731 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 19:49:12,731 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 19:49:14,891 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 19:52:58,708 - app.services.document_service - INFO - File saved: storage/documents\3081834a-f97f-4ab2-b488-76d9cea40874_Inward Clearing User Manual (1).docx (27014 bytes)
+2025-12-22 19:52:58,856 - app.parsers.docx_parser - INFO - Extracted 98 chunks from DOCX: storage/documents\3081834a-f97f-4ab2-b488-76d9cea40874_Inward Clearing User Manual (1).docx
+2025-12-22 19:52:58,856 - app.services.indexer_service - INFO - Adding 98 chunks to index...
+2025-12-22 19:53:40,308 - app.services.document_service - INFO - File saved: storage/documents\30b48f69-e688-40c5-b70e-3195430d5140_Architecture (1).docx (19427 bytes)
+2025-12-22 19:53:40,381 - app.parsers.docx_parser - INFO - Extracted 72 chunks from DOCX: storage/documents\30b48f69-e688-40c5-b70e-3195430d5140_Architecture (1).docx
+2025-12-22 19:53:40,381 - app.services.indexer_service - INFO - Adding 72 chunks to index...
+2025-12-22 19:54:55,676 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 19:56:11,703 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 19:57:33,961 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 19:58:58,717 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 19:58:58,719 - app.routers.impact_analysis - WARNING - Invalid JSON detected. Retrying correction.
+2025-12-22 19:59:31,315 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 20:11:46,346 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 20:25:05,966 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 20:25:06,223 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 20:25:17,458 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:25:17,458 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:25:21,726 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 20:26:11,161 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 20:27:18,953 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 20:37:28,985 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 20:37:29,222 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 20:37:31,935 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:37:31,935 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:37:36,211 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 20:37:36,855 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/impact-analysis: '\n  "impacted_functionalities"'
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 146, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 79, in __call__
+    raise exc
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\routers\impact_analysis.py", line 118, in impact_analysis
+    prompt = IMPACT_PROMPT.format(
+KeyError: '\n  "impacted_functionalities"'
+2025-12-22 20:37:54,811 - app.middleware.error_handler - ERROR - Unhandled exception on /api/v1/impact-analysis: '\n  "impacted_functionalities"'
+Traceback (most recent call last):
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\cors.py", line 146, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 79, in __call__
+    raise exc
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\middleware\exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 20, in __call__
+    raise e
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\middleware\asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\starlette\routing.py", line 66, in app
+    response = await func(request)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\.venv\lib\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+  File "C:\Users\Atik Dighe\python\LLM Tester 2\app\routers\impact_analysis.py", line 118, in impact_analysis
+    prompt = IMPACT_PROMPT.format(
+KeyError: '\n  "impacted_functionalities"'
+2025-12-22 20:39:11,837 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 20:39:12,066 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 20:39:24,704 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:39:24,704 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:39:28,763 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 20:41:01,651 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 20:43:25,895 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 20:43:26,171 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 20:43:40,841 - app.services.document_service - INFO - File saved: storage/documents\e1d2bd36-1e8f-45ef-8323-d827c3438521_NDVP_51071.xlsx (15273 bytes)
+2025-12-22 20:43:41,463 - app.parsers.excel_parser - INFO - Extracted 62 rows from Excel: storage/documents\e1d2bd36-1e8f-45ef-8323-d827c3438521_NDVP_51071.xlsx
+2025-12-22 20:43:41,463 - app.services.indexer_service - INFO - Adding 62 chunks to index...
+2025-12-22 20:43:41,463 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:43:41,463 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:43:46,013 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 20:45:42,120 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 20:49:47,807 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 20:49:48,081 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 20:50:41,353 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:50:41,355 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 20:50:45,967 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 20:53:48,001 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:04:56,665 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 21:04:56,891 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 21:05:28,736 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:05:28,737 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:05:33,172 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 21:12:28,380 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:20:03,227 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:25:48,898 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 21:25:49,157 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 21:25:57,243 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:25:57,244 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:26:10,165 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 21:31:23,872 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:33:18,221 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:38:45,324 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:40:04,333 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 21:40:04,558 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 21:40:04,569 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:40:04,569 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:40:10,621 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 21:40:31,252 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:41:23,300 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:42:07,949 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:42:18,421 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 21:42:18,660 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 21:42:33,551 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:42:33,552 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:42:37,503 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 21:42:55,341 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-22 21:44:12,447 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-22 21:44:12,649 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-22 21:44:12,649 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:44:12,649 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-22 21:44:16,384 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-22 21:53:47,552 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-23 01:00:29,520 - app.services.llm_service - ERROR - LLM generation timed out after 1000s
+2025-12-24 10:01:48,902 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-24 11:36:23,845 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-24 11:36:24,300 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-24 11:36:24,327 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-24 11:36:24,327 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-24 11:36:30,880 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-24 11:36:33,657 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-24 11:36:33,659 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-24 11:37:55,427 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-24 11:37:55,427 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-24 11:47:27,960 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-24 11:47:28,784 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-24 11:47:46,198 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-24 11:47:46,198 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-24 11:48:30,438 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-24 11:57:48,560 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-24 19:44:25,639 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-24 19:44:26,386 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-24 19:44:26,403 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-24 19:44:26,407 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-24 19:44:32,719 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-24 19:53:05,085 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-26 12:51:44,632 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-26 12:51:44,948 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-26 12:51:44,958 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-26 12:51:44,959 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-26 12:51:49,841 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-26 12:51:51,478 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 12:51:51,478 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 12:52:52,417 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-26 12:52:52,648 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-26 12:53:18,989 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-26 12:53:18,989 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-26 12:53:23,203 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-26 12:53:24,672 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 12:53:24,672 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 12:54:20,781 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 12:54:20,783 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 12:54:23,918 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 12:54:23,919 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 12:54:26,423 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 12:54:26,424 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 12:58:14,487 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-26 12:58:14,894 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-26 13:00:21,454 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-26 13:00:21,455 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-26 13:00:26,897 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-26 13:00:29,049 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 13:00:29,050 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 13:00:59,220 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 13:00:59,221 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 13:01:31,912 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-26 13:01:32,207 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-26 13:01:48,696 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-26 13:01:48,696 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-26 13:01:53,848 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-26 13:01:55,428 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 13:01:55,428 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 13:02:09,271 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 500 Internal Server Error"
+2025-12-26 13:02:09,271 - app.services.llm_service - ERROR - LLM generation failed: model requires more system memory than is currently available unable to load full model on GPU
+2025-12-26 13:04:02,694 - app.services.llm_service - ERROR - LLM generation failed: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-26 13:04:10,397 - app.services.llm_service - ERROR - LLM generation failed: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-26 13:13:09,533 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-26 13:16:42,119 - app.main - INFO - Using LLM model: qwen2:1.5b
+2025-12-26 13:16:42,649 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-12-26 13:16:42,674 - app.services.indexer_service - INFO - Loading embedding model: sentence-transformers/all-mpnet-base-v2
+2025-12-26 13:16:42,674 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-mpnet-base-v2
+2025-12-26 13:16:48,416 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-12-26 13:25:43,407 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-12-26 13:40:31,483 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"

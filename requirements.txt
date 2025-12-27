@@ -1,0 +1,28 @@
+# FastAPI and server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Async file operations
+aiofiles
+
+# Data validation
+pydantic
+# pydantic-settings==2.1.0
+
+# Document parsing
+python-docx
+pandas
+openpyxl
+
+# AI/ML
+# sentence-transformers==2.2.2
+# faiss-cpu==1.7.4
+# torch==2.1.1
+
+# LLM
+# ollama==0.1.6
+
+# Utilities
+# tqdm==4.66.1
+python-dotenv
