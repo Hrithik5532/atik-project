@@ -13,6 +13,7 @@ export default function Register() {
   const [password, setPassword] = useState('');
   const [fullName, setFullName] = useState('');
   const [role, setRole] = useState('');
+  const [signupCode, setSignupCode] = useState('');
   const [loading, setLoading] = useState(false);
   const { login } = useAuth();
   const navigate = useNavigate();
@@ -23,6 +24,10 @@ export default function Register() {
       toast.error('Please select a role');
       return;
     }
+    if (!signupCode) {
+      toast.error('Please enter signup code');
+      return;
+    }
     setLoading(true);
     try {
       const response = await axios.post(`${API}/auth/register`, {
@@ -30,6 +35,7 @@ export default function Register() {
         password,
         full_name: fullName,
         role,
+        signup_code: signupCode,
       });
       login(response.data.access_token, response.data.user);
       toast.success('Account created successfully!');
