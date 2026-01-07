@@ -346,6 +346,26 @@ async def get_project(project_id: str, current_user: User = Depends(get_current_
         project['created_at'] = datetime.fromisoformat(project['created_at'])
     return Project(**project)
 
+@api_router.delete("/projects/{project_id}")
+async def delete_project(project_id: str, current_user: User = Depends(get_current_user)):
+    if current_user.role != "manager":
+        raise HTTPException(status_code=403, detail="Only managers can delete projects")
+    
+    project = await db.projects.find_one({"id": project_id})
+    if not project:
+        raise HTTPException(status_code=404, detail="Project not found")
+    
+    # Delete all related data
+    await db.projects.delete_one({"id": project_id})
+    await db.phases.delete_many({"project_id": project_id})
+    await db.tasks.delete_many({"project_id": project_id})
+    await db.issues.delete_many({"project_id": project_id})
+    await db.testcases.delete_many({"project_id": project_id})
+    
+    await create_activity(current_user.id, "deleted", "project", project_id)
+    
+    return {"success": True, "message": "Project deleted successfully"}
+
 # Phase endpoints
 @api_router.post("/projects/{project_id}/phases", response_model=Phase)
 async def create_phase(project_id: str, phase_data: PhaseCreate, current_user: User = Depends(get_current_user)):
