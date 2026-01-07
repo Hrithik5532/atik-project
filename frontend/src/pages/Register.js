@@ -94,6 +94,20 @@ export default function Register() {
               />
             </div>
             <div>
+              <Label htmlFor="signupCode" className="text-[#F8FAFC]">Signup Code</Label>
+              <Input
+                id="signupCode"
+                type="text"
+                value={signupCode}
+                onChange={(e) => setSignupCode(e.target.value)}
+                className="bg-[#0B0E14] border-[#2A2F3A] text-white mt-1"
+                placeholder="Enter your invitation code"
+                required
+                data-testid="register-signup-code-input"
+              />
+              <p className="text-xs text-[#94A3B8] mt-1">Contact your admin for the signup code</p>
+            </div>
+            <div>
               <Label htmlFor="role" className="text-[#F8FAFC]">Role</Label>
               <Select value={role} onValueChange={setRole}>
                 <SelectTrigger className="bg-[#0B0E14] border-[#2A2F3A] text-white mt-1" data-testid="register-role-select">
