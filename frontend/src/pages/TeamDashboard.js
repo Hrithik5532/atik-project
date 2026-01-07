@@ -7,6 +7,7 @@ import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, 
 import { toast } from 'sonner';
 
 export default function TeamDashboard() {
+  const { user } = useAuth();
   const [workload, setWorkload] = useState({});
   const [projects, setProjects] = useState([]);
   const [selectedProject, setSelectedProject] = useState('all');
@@ -28,6 +29,16 @@ export default function TeamDashboard() {
       toast.error('Failed to fetch team workload');
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handleDeleteUser = async (userId, userName) => {
+    try {
+      await axios.delete(`${API}/users/${userId}`);
+      toast.success(`User "${userName}" deleted successfully`);
+      fetchData();
+    } catch (error) {
+      toast.error(error.response?.data?.detail || 'Failed to delete user');
     }
   };
 
