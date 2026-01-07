@@ -266,6 +266,23 @@ export default function PhaseDetail() {
                                   Move to {c.label}
                                 </DropdownMenuItem>
                               ))}
+                              {user?.role === 'manager' && (
+                                <>
+                                  <DropdownMenuSeparator className="bg-[#2A2F3A]" />
+                                  <DropdownMenuItem
+                                    onClick={(e) => {
+                                      e.stopPropagation();
+                                      setTaskToDelete(task);
+                                      setDeleteTaskDialogOpen(true);
+                                    }}
+                                    className="text-[#EF4444] hover:text-[#EF4444] hover:bg-[#EF4444]/20 cursor-pointer"
+                                    data-testid={`delete-task-${task.id}`}
+                                  >
+                                    <Trash2 size={14} className="mr-2" />
+                                    Delete Task
+                                  </DropdownMenuItem>
+                                </>
+                              )}
                             </DropdownMenuContent>
                           </DropdownMenu>
                         </div>
