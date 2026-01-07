@@ -1,9 +1,10 @@
 import { Link, useLocation } from 'react-router-dom';
-import { LayoutDashboard, FolderKanban, Bug, FileCheck, Users, BookOpen } from 'lucide-react';
+import { LayoutDashboard, FolderKanban, Bug, FileCheck, Users, BookOpen, Network } from 'lucide-react';
 
 const navItems = [
   { path: '/', label: 'Dashboard', icon: LayoutDashboard },
   { path: '/projects', label: 'Projects', icon: FolderKanban },
+  { path: '/mindmap', label: 'Mind Map', icon: Network },
   { path: '/team', label: 'Team', icon: Users },
   { path: '/guide', label: 'Guide', icon: BookOpen },
 ];
