@@ -135,23 +135,55 @@ export default function Projects() {
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project) => (
-            <Link
+            <div
               key={project.id}
-              to={`/projects/${project.id}`}
-              className="block bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover-lift hover:border-[#3E4552] transition-all"
+              className="block bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover-lift hover:border-[#3E4552] transition-all relative"
               data-testid={`project-card-${project.id}`}
             >
-              <h3 className="text-xl font-semibold text-white mb-2">{project.name}</h3>
-              {project.description && (
-                <p className="text-[#94A3B8] text-sm mb-4">{project.description}</p>
+              <Link to={`/projects/${project.id}`}>
+                <h3 className="text-xl font-semibold text-white mb-2">{project.name}</h3>
+                {project.description && (
+                  <p className="text-[#94A3B8] text-sm mb-4">{project.description}</p>
+                )}
+                <div className="flex items-center justify-between text-xs text-[#94A3B8]">
+                  <span>Created {new Date(project.created_at).toLocaleDateString()}</span>
+                  <span className="status-badge px-2 py-1 bg-emerald-500/10 text-emerald-400 rounded-full">
+                    {project.status}
+                  </span>
+                </div>
+              </Link>
+              {user?.role === 'manager' && (
+                <AlertDialog>
+                  <AlertDialogTrigger asChild>
+                    <button
+                      className="absolute top-4 right-4 p-2 hover:bg-[#EF4444]/20 rounded text-[#EF4444] transition-colors"
+                      onClick={(e) => e.stopPropagation()}
+                      data-testid={`delete-project-${project.id}`}
+                    >
+                      <Trash2 size={16} />
+                    </button>
+                  </AlertDialogTrigger>
+                  <AlertDialogContent className="bg-[#151921] border-[#2A2F3A]">
+                    <AlertDialogHeader>
+                      <AlertDialogTitle className="text-white">Delete Project</AlertDialogTitle>
+                      <AlertDialogDescription className="text-[#94A3B8]">
+                        Are you sure you want to delete "{project.name}"? This will also delete all phases, tasks, issues, and test cases. This action cannot be undone.
+                      </AlertDialogDescription>
+                    </AlertDialogHeader>
+                    <AlertDialogFooter>
+                      <AlertDialogCancel className="bg-[#20242D] border-[#2A2F3A] text-white hover:bg-[#2A2F3A]">Cancel</AlertDialogCancel>
+                      <AlertDialogAction
+                        className="bg-[#EF4444] hover:bg-[#DC2626] text-white"
+                        onClick={() => handleDelete(project.id, project.name)}
+                        data-testid={`confirm-delete-project-${project.id}`}
+                      >
+                        Delete
+                      </AlertDialogAction>
+                    </AlertDialogFooter>
+                  </AlertDialogContent>
+                </AlertDialog>
               )}
-              <div className="flex items-center justify-between text-xs text-[#94A3B8]">
-                <span>Created {new Date(project.created_at).toLocaleDateString()}</span>
-                <span className="status-badge px-2 py-1 bg-emerald-500/10 text-emerald-400 rounded-full">
-                  {project.status}
-                </span>
-              </div>
-            </Link>
+            </div>
           ))}
         </div>
       )}
