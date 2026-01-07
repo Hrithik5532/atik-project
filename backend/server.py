@@ -502,6 +502,22 @@ async def update_task(task_id: str, task_update: TaskUpdate, current_user: User 
         updated_task['updated_at'] = datetime.fromisoformat(updated_task['updated_at'])
     return Task(**updated_task)
 
+@api_router.delete("/tasks/{task_id}")
+async def delete_task(task_id: str, current_user: User = Depends(get_current_user)):
+    if current_user.role != "manager":
+        raise HTTPException(status_code=403, detail="Only managers can delete tasks")
+    
+    task = await db.tasks.find_one({"id": task_id})
+    if not task:
+        raise HTTPException(status_code=404, detail="Task not found")
+    
+    await db.tasks.delete_one({"id": task_id})
+    await db.comments.delete_many({"entity_type": "task", "entity_id": task_id})
+    
+    await create_activity(current_user.id, "deleted", "task", task_id)
+    
+    return {"success": True, "message": "Task deleted successfully"}
+
 # Issue endpoints
 @api_router.post("/projects/{project_id}/issues", response_model=Issue)
 async def create_issue(project_id: str, issue_data: IssueCreate, current_user: User = Depends(get_current_user)):
