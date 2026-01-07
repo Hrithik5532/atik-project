@@ -97,6 +97,19 @@ export default function PhaseDetail() {
     setTaskDialogOpen(true);
   };
 
+  const handleDeleteTask = async () => {
+    if (!taskToDelete) return;
+    try {
+      await axios.delete(`${API}/tasks/${taskToDelete.id}`);
+      toast.success('Task deleted successfully');
+      setDeleteTaskDialogOpen(false);
+      setTaskToDelete(null);
+      fetchData();
+    } catch (error) {
+      toast.error('Failed to delete task');
+    }
+  };
+
   if (loading) {
     return <div className="text-[#94A3B8]">Loading...</div>;
   }
