@@ -1,0 +1,222 @@
+{
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "sizes": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem",
+      "4xl": "2.25rem",
+      "5xl": "3rem"
+    },
+    "line_heights": {
+      "tight": 1.1,
+      "snug": 1.3,
+      "normal": 1.5,
+      "relaxed": 1.625
+    },
+    "usage": {
+      "headings": "Use 'Outfit' for all section titles, modal headers, and dashboard metrics. Weight: Semibold or Bold. Tracking: Tight.",
+      "body": "Use 'Inter' for all standard text, inputs, and labels. Weight: Regular or Medium.",
+      "code": "Use 'JetBrains Mono' for Task IDs (e.g., PROJ-123), commit hashes, API keys, and status badges."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#5E6AD2",
+        "foreground": "#FFFFFF",
+        "hover": "#4F5AC0"
+      },
+      "background": {
+        "DEFAULT": "#0B0E14",
+        "secondary": "#151921",
+        "tertiary": "#20242D"
+      },
+      "foreground": {
+        "DEFAULT": "#F8FAFC",
+        "muted": "#94A3B8"
+      },
+      "border": {
+        "DEFAULT": "#2A2F3A",
+        "hover": "#3E4552"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6",
+        "todo": "#94A3B8",
+        "inprogress": "#3B82F6",
+        "done": "#5E6AD2",
+        "blocked": "#EF4444"
+      }
+    },
+    "gradients": {
+      "subtle_glow": "radial-gradient(circle at center, rgba(94, 106, 210, 0.15) 0%, transparent 70%)",
+      "card_hover": "linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0) 100%)"
+    },
+    "usage": {
+      "background": "Use #0B0E14 for the main app background. Use #151921 for sidebar and cards.",
+      "text": "Use #F8FAFC for primary text, #94A3B8 for secondary text/labels.",
+      "borders": "Use #2A2F3A for dividers and card borders. 1px width.",
+      "primary_action": "Use #5E6AD2 for primary buttons and active states."
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.3)",
+      "md": "0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.15)",
+      "glow": "0 0 15px rgba(94, 106, 210, 0.3)"
+    },
+    "radius": {
+      "sm": "0.25rem",
+      "md": "0.375rem",
+      "lg": "0.5rem",
+      "full": "9999px"
+    },
+    "borders": {
+      "default": "1px solid #2A2F3A",
+      "active": "1px solid #5E6AD2"
+    },
+    "glassmorphism": {
+      "overlay": "backdrop-filter: blur(12px); background: rgba(11, 14, 20, 0.7);"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#5E6AD2] text-white hover:bg-[#4F5AC0] shadow-lg shadow-indigo-500/20 rounded-md px-4 py-2 font-medium transition-all",
+      "secondary": "bg-[#20242D] text-white border border-[#2A2F3A] hover:bg-[#2A2F3A] rounded-md px-4 py-2 font-medium transition-all",
+      "ghost": "bg-transparent text-[#94A3B8] hover:text-white hover:bg-[#20242D] rounded-md px-3 py-2 transition-all",
+      "icon": "p-2 rounded-md hover:bg-[#20242D] text-[#94A3B8] hover:text-white transition-colors"
+    },
+    "cards": {
+      "default": "bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover:border-[#3E4552] transition-colors",
+      "interactive": "bg-[#151921] border border-[#2A2F3A] rounded-lg p-4 cursor-pointer hover:bg-[#20242D] transition-all group"
+    },
+    "inputs": {
+      "default": "bg-[#0B0E14] border border-[#2A2F3A] text-white rounded-md px-3 py-2 focus:ring-2 focus:ring-[#5E6AD2] focus:border-transparent outline-none placeholder-[#475569]"
+    },
+    "badges": {
+      "base": "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium",
+      "success": "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20",
+      "warning": "bg-amber-500/10 text-amber-400 border border-amber-500/20",
+      "error": "bg-rose-500/10 text-rose-400 border border-rose-500/20",
+      "neutral": "bg-slate-800 text-slate-400 border border-slate-700"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "kanban": "flex gap-6 overflow-x-auto pb-4 snap-x",
+      "form": "grid grid-cols-1 gap-y-6 gap-x-4 sm:grid-cols-6"
+    },
+    "spacing": {
+      "section": "py-12",
+      "container": "px-4 sm:px-6 lg:px-8",
+      "card_internal": "p-6"
+    },
+    "containers": {
+      "main": "max-w-7xl mx-auto w-full",
+      "narrow": "max-w-3xl mx-auto w-full"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-200 ease-in-out",
+      "slow": "transition-all duration-500 ease-out"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-300",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-300",
+      "pulse_subtle": "animate-pulse"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets WCAG AA standards (4.5:1). Use lighter grays (#94A3B8) on dark backgrounds, never dark gray.",
+    "focus_states": "Visible focus rings (ring-2 ring-indigo-500) on all interactive elements.",
+    "aria": "Use aria-labels for icon-only buttons. Use role='status' for dynamic updates."
+  },
+  "media": {
+    "avatars": "Rounded-full, object-cover. Fallback to initials if image fails.",
+    "thumbnails": "Rounded-md, object-cover, aspect-video or aspect-square."
+  },
+  "3d_libraries": {
+    "charts": "Recharts (Standard) or Visx (Advanced). Use 'recharts' for this project.",
+    "canvas": "Not required for this MVP. Use CSS/SVG for visuals."
+  },
+  "image_urls": {
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1586710743864-260430279452?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3Njc2Nzc5MTZ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional woman in gray shirt",
+        "category": "User Avatar"
+      },
+      {
+        "url": "https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg",
+        "description": "Professional man in suit",
+        "category": "User Avatar"
+      },
+      {
+        "url": "https://images.pexels.com/photos/32160350/pexels-photo-32160350.jpeg",
+        "description": "Professional portrait",
+        "category": "User Avatar"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1634133472760-e5c2bd346787?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwZGl2ZXJzZXxlbnwwfHx8fDE3Njc2Nzc5MTZ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Man with glasses",
+        "category": "User Avatar"
+      }
+    ],
+    "backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1737505598998-693328b57ae3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRhcmslMjBnZW9tZXRyaWMlMjB0ZWNobm9sb2d5JTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njc3Njg2MjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract dark geometric blocks",
+        "category": "Login Background"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1759159347827-de3a54002de7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGRhcmslMjBnZW9tZXRyaWMlMjB0ZWNobm9sb2d5JTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Njc3Njg2MjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Dark cubes with green lines",
+        "category": "Hero/Dashboard Background"
+      }
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": "Implement a 'Linear-style' high-density interface. Focus on speed, keyboard accessibility, and information density. Use the Dark Mode palette by default.",
+    "layout_strategy": "Use a fixed sidebar for navigation and a fluid main content area. For the Kanban board, ensure horizontal scrolling works smoothly. Use 'Control Room' grid logic for the main dashboard.",
+    "component_overrides": "Customize Shadcn components to match the 'Deep Space' theme. Remove default heavy shadows and replace with subtle borders (#2A2F3A). Use 'Outfit' font for all headers.",
+    "charts": "Use Recharts with the custom color palette defined in 'colors.palette.status'. Ensure tooltips are styled with the dark theme (bg-[#151921] border-[#2A2F3A]).",
+    "testing": "Add 'data-testid' to all interactive elements (buttons, inputs, cards). Format: 'page-section-element-action' (e.g., 'login-form-submit-btn')."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for overlays and sticky headers.",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'. This results in breaking transforms.",
+    "You MUST NOT center align the app container. This disrupts the human natural reading flow of text.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Components MUST use named exports (export const ComponentName = ...).",
+    "Pages MUST use default exports (export default function PageName() {...}).",
+    "Use 'sonner' for toasts."
+  ]
+}
