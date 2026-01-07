@@ -12,6 +12,7 @@ import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, 
 import { toast } from 'sonner';
 
 export default function Projects() {
+  const { user } = useAuth();
   const [projects, setProjects] = useState([]);
   const [loading, setLoading] = useState(true);
   const [open, setOpen] = useState(false);
@@ -48,6 +49,16 @@ export default function Projects() {
       toast.error('Failed to create project');
     } finally {
       setSubmitting(false);
+    }
+  };
+
+  const handleDelete = async (projectId, projectName) => {
+    try {
+      await axios.delete(`${API}/projects/${projectId}`);
+      toast.success(`Project "${projectName}" deleted successfully`);
+      fetchProjects();
+    } catch (error) {
+      toast.error('Failed to delete project');
     }
   };
 
