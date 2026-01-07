@@ -13,7 +13,7 @@ import ReactFlow, {
 } from 'reactflow';
 import 'reactflow/dist/style.css';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { FolderKanban, GitBranch, CheckSquare, Bug, FileCheck, Users, Calendar, AlertCircle } from 'lucide-react';
+import { FolderKanban, GitBranch, CheckSquare, Bug, FileCheck, AlertCircle } from 'lucide-react';
 import { toast } from 'sonner';
 
 export default function MindMap() {
@@ -21,7 +21,6 @@ export default function MindMap() {
   const [projects, setProjects] = useState([]);
   const [selectedProject, setSelectedProject] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [projectData, setProjectData] = useState(null);
   const [nodes, setNodes, onNodesChange] = useNodesState([]);
   const [edges, setEdges, onEdgesChange] = useEdgesState([]);
 
@@ -33,7 +32,7 @@ export default function MindMap() {
     if (selectedProject) {
       buildMindMap(selectedProject);
     }
-  }, [selectedProject, buildMindMap]);
+  }, [selectedProject]);
 
   const fetchProjects = async () => {
     try {
@@ -49,7 +48,7 @@ export default function MindMap() {
     }
   };
 
-  const buildMindMap = useCallback(async (projectId) => {
+  const buildMindMap = async (projectId) => {
     try {
       const [projectRes, phasesRes, tasksRes, issuesRes, testcasesRes, usersRes] = await Promise.all([
         axios.get(`${API}/projects/${projectId}`),
@@ -67,12 +66,9 @@ export default function MindMap() {
       const testcases = testcasesRes.data;
       const users = usersRes.data;
 
-      setProjectData({ project, phases, tasks, issues, testcases, users });
-
       const newNodes = [];
       const newEdges = [];
 
-      // Calculate statistics
       const totalTasks = tasks.length;
       const completedTasks = tasks.filter(t => t.status === 'done').length;
       const totalIssues = issues.length;
@@ -80,7 +76,6 @@ export default function MindMap() {
       const totalTestCases = testcases.length;
       const passedTests = testcases.filter(tc => tc.status === 'pass').length;
 
-      // Root project node - centered at top
       newNodes.push({
         id: `project-${project.id}`,
         type: 'projectNode',
@@ -100,7 +95,6 @@ export default function MindMap() {
       });
 
       if (phases.length === 0) {
-        // Show empty state
         newNodes.push({
           id: 'empty-state',
           type: 'emptyNode',
@@ -119,7 +113,6 @@ export default function MindMap() {
           style: { stroke: '#94A3B8', strokeDasharray: '5,5' },
         });
       } else {
-        // Position phases in a horizontal layout
         const phaseSpacing = 400;
         const startX = 150 + ((phases.length - 1) * phaseSpacing) / 2;
 
@@ -135,7 +128,6 @@ export default function MindMap() {
           const phaseOpenIssues = phaseIssues.filter(i => i.status !== 'closed').length;
           const phasePassedTests = phaseTestcases.filter(tc => tc.status === 'pass').length;
 
-          // Phase node
           newNodes.push({
             id: `phase-${phase.id}`,
             type: 'phaseNode',
@@ -155,7 +147,6 @@ export default function MindMap() {
             targetPosition: Position.Top,
           });
 
-          // Connect project to phase
           newEdges.push({
             id: `edge-project-phase-${phase.id}`,
             source: `project-${project.id}`,
@@ -166,10 +157,8 @@ export default function MindMap() {
             markerEnd: { type: MarkerType.ArrowClosed, color: '#5E6AD2', width: 20, height: 20 },
           });
 
-          // Create summary nodes for each category
           let categoryY = phaseY + 200;
 
-          // Tasks summary node
           if (phaseTasks.length > 0) {
             newNodes.push({
               id: `tasks-summary-${phase.id}`,
@@ -208,7 +197,6 @@ export default function MindMap() {
             });
           }
 
-          // Issues summary node
           if (phaseIssues.length > 0) {
             newNodes.push({
               id: `issues-summary-${phase.id}`,
@@ -247,7 +235,6 @@ export default function MindMap() {
             });
           }
 
-          // Test Cases summary node
           if (phaseTestcases.length > 0) {
             newNodes.push({
               id: `testcases-summary-${phase.id}`,
@@ -292,7 +279,7 @@ export default function MindMap() {
       toast.error('Failed to build mind map');
       console.error(error);
     }
-  }, [navigate, setNodes, setEdges]);
+  };
 
   const onNodeClick = useCallback((event, node) => {
     if (node.data.onClick) {
@@ -391,7 +378,6 @@ export default function MindMap() {
   );
 }
 
-// Custom Node Components
 function ProjectNode({ data }) {
   return (
     <div
@@ -520,7 +506,6 @@ function SummaryNode({ data }) {
       className="bg-[#151921] rounded-lg shadow-xl border-2 border-[#2A2F3A] cursor-pointer hover:border-[#3E4552] transition-all duration-200 min-w-[260px] max-w-[260px]"
     >
       <div className="p-4">
-        {/* Header */}
         <div className="flex items-center justify-between mb-3">
           <div className="flex items-center gap-2">
             <div 
@@ -536,7 +521,6 @@ function SummaryNode({ data }) {
           </div>
         </div>
 
-        {/* Status Breakdown */}
         <div className="space-y-1.5 mb-3">
           {Object.entries(data.statusBreakdown).map(([status, count]) => (
             count > 0 && (
@@ -554,9 +538,8 @@ function SummaryNode({ data }) {
           ))}
         </div>
 
-        {/* Items List */}
         <div className="border-t border-[#2A2F3A] pt-3 space-y-2">
-          {data.items.slice(0, 3).map((item, index) => (
+          {data.items.slice(0, 3).map((item) => (
             <div key={item.id} className="text-xs">
               <div className="text-white truncate font-medium" title={item.title}>
                 {item.title}
