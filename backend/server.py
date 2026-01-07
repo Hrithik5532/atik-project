@@ -276,6 +276,11 @@ async def create_activity(user_id: str, action: str, entity_type: str, entity_id
 # Auth endpoints
 @api_router.post("/auth/register", response_model=Token)
 async def register(user_data: UserCreate):
+    # Validate signup code
+    required_code = os.environ.get('SIGNUP_CODE', '')
+    if user_data.signup_code != required_code:
+        raise HTTPException(status_code=400, detail="Invalid signup code")
+    
     existing_user = await db.users.find_one({"email": user_data.email})
     if existing_user:
         raise HTTPException(status_code=400, detail="Email already registered")
