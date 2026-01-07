@@ -195,32 +195,64 @@ export default function ProjectDetail() {
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {phases.map((phase) => (
-              <Link
+              <div
                 key={phase.id}
-                to={`/projects/${projectId}/phases/${phase.id}`}
-                className="block bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover-lift hover:border-[#3E4552] transition-all"
+                className="block bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover-lift hover:border-[#3E4552] transition-all relative"
                 data-testid={`phase-card-${phase.id}`}
               >
-                <div className="flex items-center justify-between mb-3">
-                  <h3 className="text-xl font-semibold text-white">{phase.name}</h3>
-                  {phase.version && (
-                    <span className="status-badge px-2 py-1 bg-[#20242D] text-[#94A3B8] rounded-full text-xs">
-                      {phase.version}
+                <Link to={`/projects/${projectId}/phases/${phase.id}`}>
+                  <div className="flex items-center justify-between mb-3">
+                    <h3 className="text-xl font-semibold text-white">{phase.name}</h3>
+                    {phase.version && (
+                      <span className="status-badge px-2 py-1 bg-[#20242D] text-[#94A3B8] rounded-full text-xs">
+                        {phase.version}
+                      </span>
+                    )}
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span
+                      className="status-badge px-3 py-1 rounded-full text-xs font-medium"
+                      style={{
+                        backgroundColor: `${phaseTypeColors[phase.type]}20`,
+                        color: phaseTypeColors[phase.type],
+                      }}
+                    >
+                      {phase.type}
                     </span>
-                  )}
-                </div>
-                <div className="flex items-center gap-2">
-                  <span
-                    className="status-badge px-3 py-1 rounded-full text-xs font-medium"
-                    style={{
-                      backgroundColor: `${phaseTypeColors[phase.type]}20`,
-                      color: phaseTypeColors[phase.type],
-                    }}
-                  >
-                    {phase.type}
-                  </span>
-                </div>
-              </Link>
+                  </div>
+                </Link>
+                {user?.role === 'manager' && (
+                  <AlertDialog>
+                    <AlertDialogTrigger asChild>
+                      <button
+                        className="absolute top-4 right-4 p-2 hover:bg-[#EF4444]/20 rounded text-[#EF4444] transition-colors"
+                        onClick={(e) => e.stopPropagation()}
+                        data-testid={`delete-phase-${phase.id}`}
+                      >
+                        <Trash2 size={16} />
+                      </button>
+                    </AlertDialogTrigger>
+                    <AlertDialogContent className="bg-[#151921] border-[#2A2F3A]">
+                      <AlertDialogHeader>
+                        <AlertDialogTitle className="text-white">Delete Phase</AlertDialogTitle>
+                        <AlertDialogDescription className="text-[#94A3B8]">
+                          Are you sure you want to delete "{phase.name}"? This will also delete all tasks, issues, and test cases in this phase. This action cannot be undone.
+                        </AlertDialogDescription>
+                      </AlertDialogHeader>
+                      <AlertDialogFooter>
+                        <AlertDialogCancel className="bg-[#20242D] border-[#2A2F3A] text-white hover:bg-[#2A2F3A]">Cancel</AlertDialogCancel>
+                        <AlertDialogAction
+                          className="bg-[#EF4444] hover:bg-[#DC2626] text-white"
+                          onClick={() => handleDeletePhase(phase.id, phase.name)}
+                          data-testid={`confirm-delete-phase-${phase.id}`}
+                        >
+                          Delete
+                        </AlertDialogAction>
+                      </AlertDialogFooter>
+                    </AlertDialogContent>
+                  </AlertDialog>
+                )}
+              </div>
             ))}
           </div>
         )}
