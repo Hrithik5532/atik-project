@@ -33,7 +33,7 @@ export default function MindMap() {
     if (selectedProject) {
       buildMindMap(selectedProject);
     }
-  }, [selectedProject]);
+  }, [selectedProject, buildMindMap]);
 
   const fetchProjects = async () => {
     try {
