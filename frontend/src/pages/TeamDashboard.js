@@ -79,22 +79,52 @@ export default function TeamDashboard() {
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {workloadArray.map((item) => {
-            const user = item.user;
+            const teamUser = item.user;
             return (
               <div
-                key={user.id}
-                className="bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover-lift hover:border-[#3E4552] transition-all"
-                data-testid={`team-member-card-${user.id}`}
+                key={teamUser.id}
+                className="bg-[#151921] border border-[#2A2F3A] rounded-lg p-6 hover-lift hover:border-[#3E4552] transition-all relative"
+                data-testid={`team-member-card-${teamUser.id}`}
               >
+                {user?.role === 'manager' && teamUser.id !== user.id && (
+                  <AlertDialog>
+                    <AlertDialogTrigger asChild>
+                      <button
+                        className="absolute top-4 right-4 p-2 hover:bg-[#EF4444]/20 rounded text-[#EF4444] transition-colors"
+                        data-testid={`delete-user-${teamUser.id}`}
+                      >
+                        <Trash2 size={16} />
+                      </button>
+                    </AlertDialogTrigger>
+                    <AlertDialogContent className="bg-[#151921] border-[#2A2F3A]">
+                      <AlertDialogHeader>
+                        <AlertDialogTitle className="text-white">Delete User</AlertDialogTitle>
+                        <AlertDialogDescription className="text-[#94A3B8]">
+                          Are you sure you want to delete "{teamUser.full_name}"? Their tasks and issues will be unassigned. This action cannot be undone.
+                        </AlertDialogDescription>
+                      </AlertDialogHeader>
+                      <AlertDialogFooter>
+                        <AlertDialogCancel className="bg-[#20242D] border-[#2A2F3A] text-white hover:bg-[#2A2F3A]">Cancel</AlertDialogCancel>
+                        <AlertDialogAction
+                          className="bg-[#EF4444] hover:bg-[#DC2626] text-white"
+                          onClick={() => handleDeleteUser(teamUser.id, teamUser.full_name)}
+                          data-testid={`confirm-delete-user-${teamUser.id}`}
+                        >
+                          Delete
+                        </AlertDialogAction>
+                      </AlertDialogFooter>
+                    </AlertDialogContent>
+                  </AlertDialog>
+                )}
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-[#5E6AD2] flex items-center justify-center text-white text-lg font-semibold">
-                    {user.full_name.charAt(0).toUpperCase()}
+                    {teamUser.full_name.charAt(0).toUpperCase()}
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-lg font-semibold text-white">{user.full_name}</h3>
-                    <p className="text-sm text-[#94A3B8]">{user.email}</p>
+                    <h3 className="text-lg font-semibold text-white">{teamUser.full_name}</h3>
+                    <p className="text-sm text-[#94A3B8]">{teamUser.email}</p>
                     <span className="inline-block mt-2 px-3 py-1 bg-[#5E6AD2]/20 text-[#5E6AD2] text-xs rounded-full">
-                      {user.role}
+                      {teamUser.role}
                     </span>
                   </div>
                 </div>
