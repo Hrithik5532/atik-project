@@ -350,6 +350,27 @@ export default function PhaseDetail() {
           </DialogContent>
         </Dialog>
       )}
+
+      <AlertDialog open={deleteTaskDialogOpen} onOpenChange={setDeleteTaskDialogOpen}>
+        <AlertDialogContent className="bg-[#151921] border-[#2A2F3A]">
+          <AlertDialogHeader>
+            <AlertDialogTitle className="text-white">Delete Task</AlertDialogTitle>
+            <AlertDialogDescription className="text-[#94A3B8]">
+              Are you sure you want to delete "{taskToDelete?.title}"? This action cannot be undone.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel className="bg-[#20242D] border-[#2A2F3A] text-white hover:bg-[#2A2F3A]">Cancel</AlertDialogCancel>
+            <AlertDialogAction
+              className="bg-[#EF4444] hover:bg-[#DC2626] text-white"
+              onClick={handleDeleteTask}
+              data-testid="confirm-delete-task"
+            >
+              Delete
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </div>
   );
 }
