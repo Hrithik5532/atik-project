@@ -391,26 +391,115 @@ export default function MindMap() {
   );
 }
 
-// Custom Node Component
-function CustomNode({ data }) {
-  const Icon = data.icon;
-  
-  const typeStyles = {
-    project: 'bg-[#5E6AD2] border-[#5E6AD2]',
-    phase: 'bg-[#8B5CF6] border-[#8B5CF6]',
-    task: 'bg-[#3B82F6] border-[#3B82F6]',
-    issue: 'bg-[#EF4444] border-[#EF4444]',
-    testcase: 'bg-[#10B981] border-[#10B981]',
-    count: 'bg-[#94A3B8] border-[#94A3B8]'
+// Custom Node Components
+function ProjectNode({ data }) {
+  return (
+    <div
+      className="bg-gradient-to-br from-[#5E6AD2] to-[#4F5AC0] rounded-xl shadow-2xl border-2 border-[#5E6AD2] cursor-pointer hover:scale-105 transition-all duration-200 min-w-[320px]"
+      style={{ boxShadow: '0 0 30px rgba(94, 106, 210, 0.3)' }}
+    >
+      <div className="p-6">
+        <div className="flex items-center gap-3 mb-3">
+          <div className="w-12 h-12 rounded-lg bg-white/20 flex items-center justify-center">
+            <FolderKanban size={24} className="text-white" />
+          </div>
+          <div className="flex-1">
+            <div className="text-white font-bold text-lg">{data.label}</div>
+            {data.description && (
+              <div className="text-white/70 text-xs mt-1 line-clamp-1">{data.description}</div>
+            )}
+          </div>
+        </div>
+        <div className="grid grid-cols-2 gap-2 mt-4">
+          <div className="bg-white/10 rounded-lg p-2">
+            <div className="text-white/60 text-xs">Phases</div>
+            <div className="text-white font-semibold">{data.stats.phases}</div>
+          </div>
+          <div className="bg-white/10 rounded-lg p-2">
+            <div className="text-white/60 text-xs">Tasks</div>
+            <div className="text-white font-semibold">{data.stats.tasks}</div>
+          </div>
+          <div className="bg-white/10 rounded-lg p-2">
+            <div className="text-white/60 text-xs">Issues</div>
+            <div className="text-white font-semibold">{data.stats.issues}</div>
+          </div>
+          <div className="bg-white/10 rounded-lg p-2">
+            <div className="text-white/60 text-xs">Tests</div>
+            <div className="text-white font-semibold">{data.stats.tests}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function PhaseNode({ data }) {
+  const typeColors = {
+    initial: '#3B82F6',
+    development: '#F59E0B',
+    staging: '#8B5CF6',
+    production: '#10B981',
   };
 
-  const sizeStyles = {
-    project: 'px-6 py-4 text-base',
-    phase: 'px-5 py-3 text-sm',
-    task: 'px-4 py-2 text-xs',
-    issue: 'px-4 py-2 text-xs',
-    testcase: 'px-4 py-2 text-xs',
-    count: 'px-3 py-2 text-xs'
+  return (
+    <div
+      className="bg-[#151921] rounded-lg shadow-xl border-2 cursor-pointer hover:scale-105 transition-all duration-200 min-w-[280px]"
+      style={{ 
+        borderColor: typeColors[data.type] || '#8B5CF6',
+        boxShadow: `0 0 20px ${typeColors[data.type]}40`
+      }}
+    >
+      <div className="p-5">
+        <div className="flex items-center gap-2 mb-3">
+          <div 
+            className="w-10 h-10 rounded-lg flex items-center justify-center"
+            style={{ backgroundColor: `${typeColors[data.type]}30` }}
+          >
+            <GitBranch size={20} style={{ color: typeColors[data.type] }} />
+          </div>
+          <div className="flex-1">
+            <div className="text-white font-semibold">{data.label}</div>
+            <div className="flex items-center gap-2 mt-1">
+              {data.version && (
+                <span className="text-xs px-2 py-0.5 rounded-full bg-[#20242D] text-[#94A3B8]">{data.version}</span>
+              )}
+              <span 
+                className="text-xs px-2 py-0.5 rounded-full capitalize"
+                style={{ 
+                  backgroundColor: `${typeColors[data.type]}20`,
+                  color: typeColors[data.type]
+                }}
+              >
+                {data.type}
+              </span>
+            </div>
+          </div>
+        </div>
+        <div className="space-y-2">
+          <div className="flex items-center justify-between text-xs">
+            <span className="text-[#94A3B8]">Tasks</span>
+            <span className="text-white font-medium">{data.stats.tasks}</span>
+          </div>
+          <div className="flex items-center justify-between text-xs">
+            <span className="text-[#94A3B8]">Open Issues</span>
+            <span className="text-[#EF4444] font-medium">{data.stats.issues}</span>
+          </div>
+          <div className="flex items-center justify-between text-xs">
+            <span className="text-[#94A3B8]">Tests</span>
+            <span className="text-white font-medium">{data.stats.tests}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function SummaryNode({ data }) {
+  const Icon = data.icon;
+  const iconColors = {
+    Tasks: '#3B82F6',
+    Issues: '#EF4444',
+    'Test Cases': '#10B981'
   };
 
   const statusColors = {
@@ -428,32 +517,84 @@ function CustomNode({ data }) {
 
   return (
     <div
-      className={`${typeStyles[data.type]} ${sizeStyles[data.type]} rounded-lg shadow-lg text-white cursor-pointer hover:scale-105 transition-transform border-2`}
-      style={{ minWidth: data.type === 'project' ? '200px' : data.type === 'phase' ? '150px' : '120px' }}
+      className="bg-[#151921] rounded-lg shadow-xl border-2 border-[#2A2F3A] cursor-pointer hover:border-[#3E4552] transition-all duration-200 min-w-[260px] max-w-[260px]"
     >
-      <div className="flex items-center gap-2">
-        {Icon && <Icon size={data.type === 'project' ? 20 : 16} />}
-        <div className="flex-1">
-          <div className="font-semibold truncate" style={{ maxWidth: '150px' }}>
-            {data.label}
+      <div className="p-4">
+        {/* Header */}
+        <div className="flex items-center justify-between mb-3">
+          <div className="flex items-center gap-2">
+            <div 
+              className="w-8 h-8 rounded-lg flex items-center justify-center"
+              style={{ backgroundColor: `${iconColors[data.label]}20` }}
+            >
+              <Icon size={16} style={{ color: iconColors[data.label] }} />
+            </div>
+            <div>
+              <div className="text-white font-medium text-sm">{data.label}</div>
+              <div className="text-[#94A3B8] text-xs">{data.count} total</div>
+            </div>
           </div>
-          {data.subtext && (
-            <div className="text-xs opacity-80 truncate">{data.subtext}</div>
-          )}
-          {data.description && data.type === 'project' && (
-            <div className="text-xs opacity-80 truncate mt-1">{data.description}</div>
-          )}
-          {data.status && (
-            <div className="mt-1">
-              <span 
-                className="text-xs px-2 py-0.5 rounded-full"
-                style={{ 
-                  backgroundColor: `${statusColors[data.status]}20`,
-                  color: statusColors[data.status]
-                }}
-              >
-                {data.status}
-              </span>
+        </div>
+
+        {/* Status Breakdown */}
+        <div className="space-y-1.5 mb-3">
+          {Object.entries(data.statusBreakdown).map(([status, count]) => (
+            count > 0 && (
+              <div key={status} className="flex items-center justify-between text-xs">
+                <div className="flex items-center gap-1.5">
+                  <div 
+                    className="w-2 h-2 rounded-full"
+                    style={{ backgroundColor: statusColors[status] }}
+                  ></div>
+                  <span className="text-[#94A3B8] capitalize">{status.replace('inprogress', 'in progress')}</span>
+                </div>
+                <span className="text-white font-medium">{count}</span>
+              </div>
+            )
+          ))}
+        </div>
+
+        {/* Items List */}
+        <div className="border-t border-[#2A2F3A] pt-3 space-y-2">
+          {data.items.slice(0, 3).map((item, index) => (
+            <div key={item.id} className="text-xs">
+              <div className="text-white truncate font-medium" title={item.title}>
+                {item.title}
+              </div>
+              <div className="flex items-center gap-2 mt-1">
+                {item.status && (
+                  <span 
+                    className="px-1.5 py-0.5 rounded text-xs"
+                    style={{ 
+                      backgroundColor: `${statusColors[item.status]}20`,
+                      color: statusColors[item.status]
+                    }}
+                  >
+                    {item.status}
+                  </span>
+                )}
+                {item.priority && (
+                  <span className="text-[#94A3B8]">{item.priority}</span>
+                )}
+                {item.severity && (
+                  <span className="text-[#94A3B8]">{item.severity}</span>
+                )}
+                {item.assignee && (
+                  <span className="text-[#94A3B8] truncate" title={item.assignee}>
+                    👤 {item.assignee}
+                  </span>
+                )}
+                {item.executedBy && (
+                  <span className="text-[#94A3B8] truncate" title={item.executedBy}>
+                    ✓ {item.executedBy}
+                  </span>
+                )}
+              </div>
+            </div>
+          ))}
+          {data.moreCount > 0 && (
+            <div className="text-center text-[#5E6AD2] text-xs font-medium pt-1">
+              +{data.moreCount} more
             </div>
           )}
         </div>
@@ -462,6 +603,23 @@ function CustomNode({ data }) {
   );
 }
 
+function EmptyNode({ data }) {
+  return (
+    <div className="bg-[#151921] rounded-lg shadow-xl border-2 border-dashed border-[#2A2F3A] cursor-pointer hover:border-[#5E6AD2] transition-all duration-200 p-8 min-w-[400px]">
+      <div className="text-center">
+        <AlertCircle size={48} className="text-[#94A3B8] mx-auto mb-4" />
+        <p className="text-[#94A3B8] text-sm">{data.message}</p>
+        <button className="mt-4 px-4 py-2 bg-[#5E6AD2] text-white rounded-lg text-sm hover:bg-[#4F5AC0] transition-colors">
+          Create Phase
+        </button>
+      </div>
+    </div>
+  );
+}
+
 const nodeTypes = {
-  custom: CustomNode,
+  projectNode: ProjectNode,
+  phaseNode: PhaseNode,
+  summaryNode: SummaryNode,
+  emptyNode: EmptyNode,
 };
