@@ -51,12 +51,13 @@ export default function MindMap() {
 
   const buildMindMap = async (projectId) => {
     try {
-      const [projectRes, phasesRes, tasksRes, issuesRes, testcasesRes] = await Promise.all([
+      const [projectRes, phasesRes, tasksRes, issuesRes, testcasesRes, usersRes] = await Promise.all([
         axios.get(`${API}/projects/${projectId}`),
         axios.get(`${API}/projects/${projectId}/phases`),
         axios.get(`${API}/projects/${projectId}/tasks`),
         axios.get(`${API}/projects/${projectId}/issues`),
         axios.get(`${API}/projects/${projectId}/testcases`),
+        axios.get(`${API}/users`),
       ]);
 
       const project = projectRes.data;
@@ -64,198 +65,232 @@ export default function MindMap() {
       const tasks = tasksRes.data;
       const issues = issuesRes.data;
       const testcases = testcasesRes.data;
+      const users = usersRes.data;
+
+      setProjectData({ project, phases, tasks, issues, testcases, users });
 
       const newNodes = [];
       const newEdges = [];
 
-      // Root project node
+      // Calculate statistics
+      const totalTasks = tasks.length;
+      const completedTasks = tasks.filter(t => t.status === 'done').length;
+      const totalIssues = issues.length;
+      const openIssues = issues.filter(i => i.status === 'open').length;
+      const totalTestCases = testcases.length;
+      const passedTests = testcases.filter(tc => tc.status === 'pass').length;
+
+      // Root project node - centered at top
       newNodes.push({
         id: `project-${project.id}`,
-        type: 'custom',
-        position: { x: 400, y: 50 },
+        type: 'projectNode',
+        position: { x: 500, y: 50 },
         data: { 
           label: project.name,
-          type: 'project',
-          icon: FolderKanban,
           description: project.description,
+          stats: {
+            phases: phases.length,
+            tasks: `${completedTasks}/${totalTasks}`,
+            issues: `${openIssues}/${totalIssues}`,
+            tests: `${passedTests}/${totalTestCases}`
+          },
           onClick: () => navigate(`/projects/${project.id}`)
         },
+        sourcePosition: Position.Bottom,
       });
 
-      // Position phases in a horizontal layout
-      phases.forEach((phase, phaseIndex) => {
-        const phaseX = 200 + (phaseIndex * 350);
-        const phaseY = 250;
-
+      if (phases.length === 0) {
+        // Show empty state
         newNodes.push({
-          id: `phase-${phase.id}`,
-          type: 'custom',
-          position: { x: phaseX, y: phaseY },
-          data: {
-            label: phase.name,
-            type: 'phase',
-            icon: GitBranch,
-            subtext: phase.version || phase.type,
-            onClick: () => navigate(`/projects/${projectId}/phases/${phase.id}`)
+          id: 'empty-state',
+          type: 'emptyNode',
+          position: { x: 450, y: 300 },
+          data: { 
+            message: 'No phases created yet. Create a phase to see the project structure.',
+            onClick: () => navigate(`/projects/${project.id}`)
           },
         });
-
-        // Connect project to phase
+        
         newEdges.push({
-          id: `edge-project-phase-${phase.id}`,
+          id: 'edge-project-empty',
           source: `project-${project.id}`,
-          target: `phase-${phase.id}`,
-          type: 'smoothstep',
-          animated: true,
-          style: { stroke: '#5E6AD2' },
-          markerEnd: { type: MarkerType.ArrowClosed, color: '#5E6AD2' },
+          target: 'empty-state',
+          type: 'straight',
+          style: { stroke: '#94A3B8', strokeDasharray: '5,5' },
         });
+      } else {
+        // Position phases in a horizontal layout
+        const phaseSpacing = 400;
+        const startX = 150 + ((phases.length - 1) * phaseSpacing) / 2;
 
-        // Get items for this phase
-        const phaseTasks = tasks.filter(t => t.phase_id === phase.id);
-        const phaseIssues = issues.filter(i => i.phase_id === phase.id);
-        const phaseTestcases = testcases.filter(tc => tc.phase_id === phase.id);
+        phases.forEach((phase, phaseIndex) => {
+          const phaseX = startX + (phaseIndex * phaseSpacing);
+          const phaseY = 300;
 
-        let itemY = phaseY + 200;
+          const phaseTasks = tasks.filter(t => t.phase_id === phase.id);
+          const phaseIssues = issues.filter(i => i.phase_id === phase.id);
+          const phaseTestcases = testcases.filter(tc => tc.phase_id === phase.id);
 
-        // Add tasks (max 3 visible)
-        phaseTasks.slice(0, 3).forEach((task, taskIndex) => {
-          const taskId = `task-${task.id}`;
-          const taskX = phaseX - 100 + (taskIndex * 80);
+          const phaseCompletedTasks = phaseTasks.filter(t => t.status === 'done').length;
+          const phaseOpenIssues = phaseIssues.filter(i => i.status !== 'closed').length;
+          const phasePassedTests = phaseTestcases.filter(tc => tc.status === 'pass').length;
 
+          // Phase node
           newNodes.push({
-            id: taskId,
-            type: 'custom',
-            position: { x: taskX, y: itemY },
+            id: `phase-${phase.id}`,
+            type: 'phaseNode',
+            position: { x: phaseX, y: phaseY },
             data: {
-              label: task.title,
-              type: 'task',
-              icon: CheckSquare,
-              status: task.status,
-              priority: task.priority,
+              label: phase.name,
+              version: phase.version,
+              type: phase.type,
+              stats: {
+                tasks: `${phaseCompletedTasks}/${phaseTasks.length}`,
+                issues: phaseOpenIssues,
+                tests: `${phasePassedTests}/${phaseTestcases.length}`
+              },
               onClick: () => navigate(`/projects/${projectId}/phases/${phase.id}`)
             },
+            sourcePosition: Position.Bottom,
+            targetPosition: Position.Top,
           });
 
+          // Connect project to phase
           newEdges.push({
-            id: `edge-phase-task-${task.id}`,
-            source: `phase-${phase.id}`,
-            target: taskId,
+            id: `edge-project-phase-${phase.id}`,
+            source: `project-${project.id}`,
+            target: `phase-${phase.id}`,
             type: 'smoothstep',
-            style: { stroke: '#3B82F6' },
-            markerEnd: { type: MarkerType.ArrowClosed, color: '#3B82F6' },
+            animated: true,
+            style: { stroke: '#5E6AD2', strokeWidth: 2 },
+            markerEnd: { type: MarkerType.ArrowClosed, color: '#5E6AD2', width: 20, height: 20 },
           });
+
+          // Create summary nodes for each category
+          let categoryY = phaseY + 200;
+
+          // Tasks summary node
+          if (phaseTasks.length > 0) {
+            newNodes.push({
+              id: `tasks-summary-${phase.id}`,
+              type: 'summaryNode',
+              position: { x: phaseX - 250, y: categoryY },
+              data: {
+                label: 'Tasks',
+                icon: CheckSquare,
+                count: phaseTasks.length,
+                items: phaseTasks.slice(0, 5).map(t => ({
+                  id: t.id,
+                  title: t.title,
+                  status: t.status,
+                  priority: t.priority,
+                  assignee: users.find(u => u.id === t.assigned_to)?.full_name
+                })),
+                moreCount: phaseTasks.length > 5 ? phaseTasks.length - 5 : 0,
+                statusBreakdown: {
+                  todo: phaseTasks.filter(t => t.status === 'todo').length,
+                  inprogress: phaseTasks.filter(t => t.status === 'inprogress').length,
+                  blocked: phaseTasks.filter(t => t.status === 'blocked').length,
+                  done: phaseTasks.filter(t => t.status === 'done').length,
+                },
+                onClick: () => navigate(`/projects/${projectId}/phases/${phase.id}`)
+              },
+              targetPosition: Position.Top,
+            });
+
+            newEdges.push({
+              id: `edge-phase-tasks-${phase.id}`,
+              source: `phase-${phase.id}`,
+              target: `tasks-summary-${phase.id}`,
+              type: 'smoothstep',
+              style: { stroke: '#3B82F6', strokeWidth: 2 },
+              markerEnd: { type: MarkerType.ArrowClosed, color: '#3B82F6' },
+            });
+          }
+
+          // Issues summary node
+          if (phaseIssues.length > 0) {
+            newNodes.push({
+              id: `issues-summary-${phase.id}`,
+              type: 'summaryNode',
+              position: { x: phaseX, y: categoryY },
+              data: {
+                label: 'Issues',
+                icon: Bug,
+                count: phaseIssues.length,
+                items: phaseIssues.slice(0, 5).map(i => ({
+                  id: i.id,
+                  title: i.title,
+                  status: i.status,
+                  severity: i.severity,
+                  assignee: users.find(u => u.id === i.assigned_to)?.full_name
+                })),
+                moreCount: phaseIssues.length > 5 ? phaseIssues.length - 5 : 0,
+                statusBreakdown: {
+                  open: phaseIssues.filter(i => i.status === 'open').length,
+                  inprogress: phaseIssues.filter(i => i.status === 'inprogress').length,
+                  resolved: phaseIssues.filter(i => i.status === 'resolved').length,
+                  closed: phaseIssues.filter(i => i.status === 'closed').length,
+                },
+                onClick: () => navigate(`/projects/${projectId}/issues`)
+              },
+              targetPosition: Position.Top,
+            });
+
+            newEdges.push({
+              id: `edge-phase-issues-${phase.id}`,
+              source: `phase-${phase.id}`,
+              target: `issues-summary-${phase.id}`,
+              type: 'smoothstep',
+              style: { stroke: '#EF4444', strokeWidth: 2 },
+              markerEnd: { type: MarkerType.ArrowClosed, color: '#EF4444' },
+            });
+          }
+
+          // Test Cases summary node
+          if (phaseTestcases.length > 0) {
+            newNodes.push({
+              id: `testcases-summary-${phase.id}`,
+              type: 'summaryNode',
+              position: { x: phaseX + 250, y: categoryY },
+              data: {
+                label: 'Test Cases',
+                icon: FileCheck,
+                count: phaseTestcases.length,
+                items: phaseTestcases.slice(0, 5).map(tc => ({
+                  id: tc.id,
+                  title: tc.title,
+                  status: tc.status,
+                  executedBy: users.find(u => u.id === tc.executed_by)?.full_name
+                })),
+                moreCount: phaseTestcases.length > 5 ? phaseTestcases.length - 5 : 0,
+                statusBreakdown: {
+                  pending: phaseTestcases.filter(tc => tc.status === 'pending').length,
+                  pass: phaseTestcases.filter(tc => tc.status === 'pass').length,
+                  fail: phaseTestcases.filter(tc => tc.status === 'fail').length,
+                },
+                onClick: () => navigate(`/projects/${projectId}/testcases`)
+              },
+              targetPosition: Position.Top,
+            });
+
+            newEdges.push({
+              id: `edge-phase-testcases-${phase.id}`,
+              source: `phase-${phase.id}`,
+              target: `testcases-summary-${phase.id}`,
+              type: 'smoothstep',
+              style: { stroke: '#10B981', strokeWidth: 2 },
+              markerEnd: { type: MarkerType.ArrowClosed, color: '#10B981' },
+            });
+          }
         });
-
-        // Show count if more tasks
-        if (phaseTasks.length > 3) {
-          newNodes.push({
-            id: `tasks-more-${phase.id}`,
-            type: 'custom',
-            position: { x: phaseX + 160, y: itemY },
-            data: {
-              label: `+${phaseTasks.length - 3} more`,
-              type: 'count',
-              icon: CheckSquare,
-              onClick: () => navigate(`/projects/${projectId}/phases/${phase.id}`)
-            },
-          });
-        }
-
-        itemY += 150;
-
-        // Add issues (max 3 visible)
-        phaseIssues.slice(0, 3).forEach((issue, issueIndex) => {
-          const issueId = `issue-${issue.id}`;
-          const issueX = phaseX - 100 + (issueIndex * 80);
-
-          newNodes.push({
-            id: issueId,
-            type: 'custom',
-            position: { x: issueX, y: itemY },
-            data: {
-              label: issue.title,
-              type: 'issue',
-              icon: Bug,
-              status: issue.status,
-              severity: issue.severity,
-              onClick: () => navigate(`/projects/${projectId}/issues`)
-            },
-          });
-
-          newEdges.push({
-            id: `edge-phase-issue-${issue.id}`,
-            source: `phase-${phase.id}`,
-            target: issueId,
-            type: 'smoothstep',
-            style: { stroke: '#EF4444' },
-            markerEnd: { type: MarkerType.ArrowClosed, color: '#EF4444' },
-          });
-        });
-
-        if (phaseIssues.length > 3) {
-          newNodes.push({
-            id: `issues-more-${phase.id}`,
-            type: 'custom',
-            position: { x: phaseX + 160, y: itemY },
-            data: {
-              label: `+${phaseIssues.length - 3} more`,
-              type: 'count',
-              icon: Bug,
-              onClick: () => navigate(`/projects/${projectId}/issues`)
-            },
-          });
-        }
-
-        itemY += 150;
-
-        // Add test cases (max 3 visible)
-        phaseTestcases.slice(0, 3).forEach((testcase, tcIndex) => {
-          const tcId = `testcase-${testcase.id}`;
-          const tcX = phaseX - 100 + (tcIndex * 80);
-
-          newNodes.push({
-            id: tcId,
-            type: 'custom',
-            position: { x: tcX, y: itemY },
-            data: {
-              label: testcase.title,
-              type: 'testcase',
-              icon: FileCheck,
-              status: testcase.status,
-              onClick: () => navigate(`/projects/${projectId}/testcases`)
-            },
-          });
-
-          newEdges.push({
-            id: `edge-phase-testcase-${testcase.id}`,
-            source: `phase-${phase.id}`,
-            target: tcId,
-            type: 'smoothstep',
-            style: { stroke: '#10B981' },
-            markerEnd: { type: MarkerType.ArrowClosed, color: '#10B981' },
-          });
-        });
-
-        if (phaseTestcases.length > 3) {
-          newNodes.push({
-            id: `testcases-more-${phase.id}`,
-            type: 'custom',
-            position: { x: phaseX + 160, y: itemY },
-            data: {
-              label: `+${phaseTestcases.length - 3} more`,
-              type: 'count',
-              icon: FileCheck,
-              onClick: () => navigate(`/projects/${projectId}/testcases`)
-            },
-          });
-        }
-      });
+      }
 
       setNodes(newNodes);
       setEdges(newEdges);
     } catch (error) {
       toast.error('Failed to build mind map');
+      console.error(error);
     }
   };
 
