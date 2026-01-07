@@ -24,6 +24,8 @@ export default function PhaseDetail() {
   const [open, setOpen] = useState(false);
   const [selectedTask, setSelectedTask] = useState(null);
   const [taskDialogOpen, setTaskDialogOpen] = useState(false);
+  const [deleteTaskDialogOpen, setDeleteTaskDialogOpen] = useState(false);
+  const [taskToDelete, setTaskToDelete] = useState(null);
 
   const [title, setTitle] = useState('');
   const [description, setDescription] = useState('');
