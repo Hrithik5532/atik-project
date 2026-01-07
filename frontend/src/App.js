@@ -91,6 +91,7 @@ function App() {
             <Route path="projects/:projectId/phases/:phaseId" element={<PhaseDetail />} />
             <Route path="projects/:projectId/issues" element={<IssuesPage />} />
             <Route path="projects/:projectId/testcases" element={<TestCasesPage />} />
+            <Route path="mindmap" element={<MindMap />} />
             <Route path="team" element={<TeamDashboard />} />
             <Route path="guide" element={<Guide />} />
           </Route>
