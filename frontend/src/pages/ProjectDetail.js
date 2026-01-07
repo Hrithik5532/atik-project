@@ -60,6 +60,16 @@ export default function ProjectDetail() {
     }
   };
 
+  const handleDeletePhase = async (phaseId, phaseName) => {
+    try {
+      await axios.delete(`${API}/phases/${phaseId}`);
+      toast.success(`Phase "${phaseName}" deleted successfully`);
+      fetchData();
+    } catch (error) {
+      toast.error('Failed to delete phase');
+    }
+  };
+
   if (loading) {
     return <div className="text-[#94A3B8]">Loading...</div>;
   }
