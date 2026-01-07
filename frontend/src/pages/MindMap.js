@@ -49,7 +49,7 @@ export default function MindMap() {
     }
   };
 
-  const buildMindMap = async (projectId) => {
+  const buildMindMap = useCallback(async (projectId) => {
     try {
       const [projectRes, phasesRes, tasksRes, issuesRes, testcasesRes, usersRes] = await Promise.all([
         axios.get(`${API}/projects/${projectId}`),
@@ -292,7 +292,7 @@ export default function MindMap() {
       toast.error('Failed to build mind map');
       console.error(error);
     }
-  };
+  }, [navigate, setNodes, setEdges]);
 
   const onNodeClick = useCallback((event, node) => {
     if (node.data.onClick) {
