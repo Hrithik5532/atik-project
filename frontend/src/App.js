@@ -91,6 +91,7 @@ function App() {
             <Route path="projects/:projectId/issues" element={<IssuesPage />} />
             <Route path="projects/:projectId/testcases" element={<TestCasesPage />} />
             <Route path="team" element={<TeamDashboard />} />
+            <Route path="guide" element={<Guide />} />
           </Route>
         </Routes>
       </BrowserRouter>
