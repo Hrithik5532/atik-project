@@ -305,16 +305,16 @@ export default function MindMap() {
   }
 
   return (
-    <div className="space-y-6 h-full" data-testid="mindmap-page">
+    <div className="space-y-4 h-full" data-testid="mindmap-page">
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-4xl font-bold text-white">Project Mind Map</h1>
-          <p className="text-[#94A3B8] mt-2">Interactive visualization of project structure</p>
+          <p className="text-[#94A3B8] mt-2">Interactive visualization of project structure and progress</p>
         </div>
-        <div className="w-64">
+        <div className="w-80">
           <Select value={selectedProject} onValueChange={setSelectedProject}>
             <SelectTrigger className="bg-[#151921] border-[#2A2F3A] text-white" data-testid="project-select">
-              <SelectValue />
+              <SelectValue placeholder="Select a project" />
             </SelectTrigger>
             <SelectContent className="bg-[#151921] border-[#2A2F3A]">
               {projects.map((project) => (
@@ -327,7 +327,7 @@ export default function MindMap() {
         </div>
       </div>
 
-      <div className="bg-[#151921] border border-[#2A2F3A] rounded-lg" style={{ height: 'calc(100vh - 200px)' }}>
+      <div className="bg-[#0B0E14] border border-[#2A2F3A] rounded-lg" style={{ height: 'calc(100vh - 220px)' }}>
         <ReactFlow
           nodes={nodes}
           edges={edges}
@@ -337,46 +337,54 @@ export default function MindMap() {
           nodeTypes={nodeTypes}
           fitView
           className="bg-[#0B0E14]"
+          minZoom={0.2}
+          maxZoom={1.5}
         >
-          <Background color="#2A2F3A" gap={16} />
-          <Controls className="bg-[#151921] border border-[#2A2F3A]" />
+          <Background color="#2A2F3A" gap={20} size={1} />
+          <Controls className="bg-[#151921] border border-[#2A2F3A] [&>button]:bg-[#151921] [&>button]:border-[#2A2F3A] [&>button]:text-white [&>button:hover]:bg-[#20242D]" />
           <MiniMap 
             nodeColor={(node) => {
               const colors = {
-                project: '#5E6AD2',
-                phase: '#8B5CF6',
-                task: '#3B82F6',
-                issue: '#EF4444',
-                testcase: '#10B981',
-                count: '#94A3B8'
+                projectNode: '#5E6AD2',
+                phaseNode: '#8B5CF6',
+                summaryNode: '#3B82F6',
+                emptyNode: '#94A3B8'
               };
-              return colors[node.data.type] || '#94A3B8';
+              return colors[node.type] || '#94A3B8';
             }}
             className="bg-[#151921] border border-[#2A2F3A]"
+            maskColor="rgba(11, 14, 20, 0.6)"
           />
         </ReactFlow>
       </div>
 
-      <div className="flex items-center gap-6 text-sm">
-        <div className="flex items-center gap-2">
-          <div className="w-4 h-4 rounded bg-[#5E6AD2]"></div>
-          <span className="text-[#94A3B8]">Project</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="w-4 h-4 rounded bg-[#8B5CF6]"></div>
-          <span className="text-[#94A3B8]">Phase</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="w-4 h-4 rounded bg-[#3B82F6]"></div>
-          <span className="text-[#94A3B8]">Task</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="w-4 h-4 rounded bg-[#EF4444]"></div>
-          <span className="text-[#94A3B8]">Issue</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="w-4 h-4 rounded bg-[#10B981]"></div>
-          <span className="text-[#94A3B8]">Test Case</span>
+      <div className="bg-[#151921] border border-[#2A2F3A] rounded-lg p-4">
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-6 text-sm">
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 rounded-full bg-[#5E6AD2]"></div>
+              <span className="text-[#94A3B8]">Project</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 rounded-full bg-[#8B5CF6]"></div>
+              <span className="text-[#94A3B8]">Phase</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 rounded-full bg-[#3B82F6]"></div>
+              <span className="text-[#94A3B8]">Tasks</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 rounded-full bg-[#EF4444]"></div>
+              <span className="text-[#94A3B8]">Issues</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 rounded-full bg-[#10B981]"></div>
+              <span className="text-[#94A3B8]">Test Cases</span>
+            </div>
+          </div>
+          <div className="text-xs text-[#94A3B8]">
+            💡 Click on any node to navigate to that section
+          </div>
         </div>
       </div>
     </div>
