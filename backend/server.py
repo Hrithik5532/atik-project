@@ -750,6 +750,28 @@ async def get_users(current_user: User = Depends(get_current_user)):
             user['created_at'] = datetime.fromisoformat(user['created_at'])
     return users
 
+@api_router.delete("/users/{user_id}")
+async def delete_user(user_id: str, current_user: User = Depends(get_current_user)):
+    if current_user.role != "manager":
+        raise HTTPException(status_code=403, detail="Only managers can delete users")
+    
+    if user_id == current_user.id:
+        raise HTTPException(status_code=400, detail="Cannot delete yourself")
+    
+    user = await db.users.find_one({"id": user_id})
+    if not user:
+        raise HTTPException(status_code=404, detail="User not found")
+    
+    await db.users.delete_one({"id": user_id})
+    
+    # Unassign tasks and issues
+    await db.tasks.update_many({"assigned_to": user_id}, {"$set": {"assigned_to": None}})
+    await db.issues.update_many({"assigned_to": user_id}, {"$set": {"assigned_to": None}})
+    
+    await create_activity(current_user.id, "deleted", "user", user_id)
+    
+    return {"success": True, "message": "User deleted successfully"}
+
 # File upload endpoint
 @api_router.post("/upload")
 async def upload_file(file: UploadFile = File(...), current_user: User = Depends(get_current_user)):
