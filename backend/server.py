@@ -49,6 +49,7 @@ class UserCreate(BaseModel):
     password: str
     full_name: str
     role: str
+    signup_code: str
 
 class UserLogin(BaseModel):
     email: EmailStr
