@@ -13,6 +13,7 @@ import IssuesPage from '@/pages/IssuesPage';
 import TestCasesPage from '@/pages/TestCasesPage';
 import TeamDashboard from '@/pages/TeamDashboard';
 import Guide from '@/pages/Guide';
+import MindMap from '@/pages/MindMap';
 import Layout from '@/components/Layout';
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
