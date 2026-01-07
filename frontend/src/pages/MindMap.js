@@ -8,11 +8,12 @@ import ReactFlow, {
   MiniMap,
   useNodesState,
   useEdgesState,
-  MarkerType
+  MarkerType,
+  Position
 } from 'reactflow';
 import 'reactflow/dist/style.css';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { FolderKanban, GitBranch, CheckSquare, Bug, FileCheck } from 'lucide-react';
+import { FolderKanban, GitBranch, CheckSquare, Bug, FileCheck, Users, Calendar, AlertCircle } from 'lucide-react';
 import { toast } from 'sonner';
 
 export default function MindMap() {
